@@ -1,23 +1,22 @@
 {
  "fuente": "Servicio web de tramitación del Senado (tramitacion.senado.cl/wspublico)",
  "fecha_verificacion": "2026-11-28",
- "ultima_actualizacion_datos": "2026-11-28 00:55",
+ "ultima_actualizacion_datos": "2026-11-28 10:03",
  "n_proyectos": 92,
  "n_en_tramitacion": 72,
  "inicio_gobierno": "2026-03-11",
  "fuentes": {
   "senado": {
-   "estado": "respaldo: el servicio web del Senado no responde; las fichas se leen desde el sitio de tramitación (las votaciones del Senado se actualizarán cuando el servicio vuelva)",
+   "estado": "ok",
    "ultima_consulta_exitosa": "2026-11-28",
-   "ultima_hora_exitosa": "2026-11-28 00:55",
-   "servicio_web_sin_respuesta_desde": "2026-11-28 00:55"
+   "ultima_hora_exitosa": "2026-11-28 10:03"
   },
   "camara_votaciones": {
    "estado": "ok",
    "ultima_consulta_exitosa": "2026-11-28"
   },
   "partidos": {
-   "estado": "senadores ok, comisiones sin conexión (ParseError), diputados ok"
+   "estado": "datos del día"
   },
   "calendario": {
    "estado": "Cámara ok, Senado ok"
