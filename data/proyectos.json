@@ -28,8 +28,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Educación",
   "fecha_inicio_etapa": "2018-07-04",
-  "dias_en_etapa": 3070,
-  "dias_desde_ingreso": 3070,
+  "dias_en_etapa": 3071,
+  "dias_desde_ingreso": 3071,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-04-08",
   "urgencia_vence_estimado": "2026-05-08",
@@ -144,11 +144,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 235 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 236 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 3070 días en Comisión de Educación."
+    "detalle": "Lleva 3071 días en Comisión de Educación."
    }
   ],
   "n_alertas": 3,
@@ -162,7 +162,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 3070,
+   "dias": 3071,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -170,7 +170,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Educación, desde el 4 de julio de 2018 (3070 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Educación, desde el 4 de julio de 2018 (3071 días).",
     "Tiene urgencia simple; el plazo estimado venció el 8 de mayo.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Educación (5 de julio de 2018)."
    ],
@@ -229,8 +229,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-06-09",
-  "dias_en_etapa": 173,
-  "dias_desde_ingreso": 1577,
+  "dias_en_etapa": 174,
+  "dias_desde_ingreso": 1578,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-08",
   "urgencia_vence_estimado": "2026-10-08",
@@ -2451,7 +2451,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    }
   ],
   "n_alertas": 2,
@@ -2466,7 +2466,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 173,
+   "dias": 174,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -2503,7 +2503,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 9 de junio (173 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 9 de junio (174 días).",
     "La Cámara de Diputados lo aprobó en general el 13 de mayo y en particular el 9 de junio.",
     "Tiene urgencia simple; el plazo estimado venció el 8 de octubre.",
     "Último trámite, sin contar urgencias: La Sala acuerda que este proyecto, una vez despachado por la Comisión de Seguridad Pública, sea conocido por la Comisión de Defensa Nacional (9 de junio).",
@@ -2567,8 +2567,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Gobierno, Descentralización y Regionalización",
   "fecha_inicio_etapa": "2024-01-17",
-  "dias_en_etapa": 1047,
-  "dias_desde_ingreso": 1577,
+  "dias_en_etapa": 1048,
+  "dias_desde_ingreso": 1578,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -4085,7 +4085,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 1047 días en Comisión de Gobierno, Descentralización y Regionalización."
+    "detalle": "Lleva 1048 días en Comisión de Gobierno, Descentralización y Regionalización."
    }
   ],
   "n_alertas": 2,
@@ -4101,7 +4101,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 1047,
+   "dias": 1048,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -4138,7 +4138,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Gobierno, Descentralización y Regionalización, desde el 17 de enero de 2024 (1047 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Gobierno, Descentralización y Regionalización, desde el 17 de enero de 2024 (1048 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 17 de enero de 2024.",
     "El Senado lo aprobó en general el 5 de mayo.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
@@ -4215,8 +4215,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-10-06",
-  "dias_en_etapa": 54,
-  "dias_desde_ingreso": 1564,
+  "dias_en_etapa": 55,
+  "dias_desde_ingreso": 1565,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-10-05",
   "urgencia_vence_estimado": "2026-10-11",
@@ -6455,7 +6455,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 54 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 55 días."
    }
   ],
   "n_alertas": 2,
@@ -6470,7 +6470,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 54,
+   "dias": 55,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -6507,7 +6507,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de octubre (54 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de octubre (55 días).",
     "La Cámara de Diputados lo aprobó en general el 1 de septiembre y en particular el 5 de octubre.",
     "Tiene urgencia discusión inmediata; el plazo estimado venció el 11 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (6 de octubre)."
@@ -6572,8 +6572,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2022-08-23",
-  "dias_en_etapa": 1559,
-  "dias_desde_ingreso": 1559,
+  "dias_en_etapa": 1560,
+  "dias_desde_ingreso": 1560,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-06-02",
   "urgencia_vence_estimado": "2026-07-02",
@@ -6737,11 +6737,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 180 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 181 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 1559 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 1560 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -6755,7 +6755,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1559,
+   "dias": 1560,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -6763,7 +6763,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 23 de agosto de 2022 (1559 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 23 de agosto de 2022 (1560 días).",
     "Tiene urgencia simple; el plazo estimado venció el 2 de julio.",
     "Último trámite, sin contar urgencias: Cuenta, Oficio de la Comisión de Seguridad Ciudadana (N° 512/25/2025), por el cual solicita recabar el acuerdo de la Sala para que le sea remitido el proyecto. ACORDADO (3 de septiembre de 2025)."
    ],
@@ -6821,8 +6821,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-03-24",
-  "dias_en_etapa": 250,
-  "dias_desde_ingreso": 1538,
+  "dias_en_etapa": 251,
+  "dias_desde_ingreso": 1539,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -13838,8 +13838,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2025-09-30",
-  "dias_en_etapa": 425,
-  "dias_desde_ingreso": 1446,
+  "dias_en_etapa": 426,
+  "dias_desde_ingreso": 1447,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-10",
   "urgencia_vence_estimado": "2026-12-10",
@@ -22956,7 +22956,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 425 días en Sala."
+    "detalle": "Lleva 426 días en Sala."
    }
   ],
   "n_alertas": 1,
@@ -22972,7 +22972,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 425,
+   "dias": 426,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -22980,7 +22980,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en segundo trámite, en la Sala del Senado, desde el 30 de septiembre de 2025 (425 días).",
+    "Está en segundo trámite, en la Sala del Senado, desde el 30 de septiembre de 2025 (426 días).",
     "La Cámara de Diputados lo aprobó en general el 9 de julio de 2025 y en particular el 17 de septiembre de 2025.",
     "El Senado lo aprobó en general el 7 de julio.",
     "Tiene urgencia simple; el plazo estimado vence el 10 de diciembre.",
@@ -23047,8 +23047,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-01-07",
-  "dias_en_etapa": 326,
-  "dias_desde_ingreso": 1433,
+  "dias_en_etapa": 327,
+  "dias_desde_ingreso": 1434,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -26983,7 +26983,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 326 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 327 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 1,
@@ -26997,7 +26997,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 326,
+   "dias": 327,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -27034,7 +27034,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 7 de enero (326 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 7 de enero (327 días).",
     "La Cámara de Diputados lo aprobó en general el 7 de abril de 2025 y en particular el 7 de enero.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (7 de enero)."
    ],
@@ -27095,8 +27095,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2023-01-03",
-  "dias_en_etapa": 1426,
-  "dias_desde_ingreso": 1426,
+  "dias_en_etapa": 1427,
+  "dias_desde_ingreso": 1427,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -27207,7 +27207,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 1426 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 1427 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 1,
@@ -27220,7 +27220,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1426,
+   "dias": 1427,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -27257,7 +27257,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 3 de enero de 2023 (1426 días).",
+    "Está en primer trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 3 de enero de 2023 (1427 días).",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (4 de enero de 2023)."
    ],
    "indicado": [],
@@ -27314,8 +27314,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión Mixta",
   "fecha_inicio_etapa": "2026-10-19",
-  "dias_en_etapa": 41,
-  "dias_desde_ingreso": 1329,
+  "dias_en_etapa": 42,
+  "dias_desde_ingreso": 1330,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-10-05",
   "urgencia_vence_estimado": "2026-10-11",
@@ -66361,8 +66361,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2023-04-11",
-  "dias_en_etapa": 1328,
-  "dias_desde_ingreso": 1328,
+  "dias_en_etapa": 1329,
+  "dias_desde_ingreso": 1329,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-18",
   "urgencia_vence_estimado": "2026-12-18",
@@ -66501,7 +66501,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 1328 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 1329 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 1,
@@ -66516,7 +66516,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1328,
+   "dias": 1329,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -66553,7 +66553,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 11 de abril de 2023 (1328 días).",
+    "Está en primer trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 11 de abril de 2023 (1329 días).",
     "Tiene urgencia simple; el plazo estimado vence el 18 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (12 de abril de 2023).",
     "Desde su último avance se han presentado o renovado 3 urgencias."
@@ -66611,8 +66611,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Salud",
   "fecha_inicio_etapa": "2026-11-25",
-  "dias_en_etapa": 4,
-  "dias_desde_ingreso": 1321,
+  "dias_en_etapa": 5,
+  "dias_desde_ingreso": 1322,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -68165,7 +68165,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 4,
+   "dias": 5,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -68173,7 +68173,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en segundo trámite en la Cámara de Diputados, en la comisión de Salud, desde el 25 de noviembre (4 días).",
+    "Está en segundo trámite en la Cámara de Diputados, en la comisión de Salud, desde el 25 de noviembre (5 días).",
     "El Senado lo aprobó en general el 21 de julio y en particular el 24 de noviembre.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: A solicitud del diputado Benjamín Moreno, la Sala acordó radicar el proyecto en la Comisión de Salud, y una vez despachado, remitirlo a la de Constitución (25 de noviembre)."
@@ -68216,17 +68216,7 @@
   "acot_n": "9",
   "acot_iniciativa": "Supresión notificaciones judiciales por Carabineros",
   "acot_grupo": "En tramitación al anunciarse",
-  "agenda": [
-   {
-    "fecha": "2026-11-24",
-    "horario": "12:30 a 14:00",
-    "camara": "Senado",
-    "tipo": "Comisión",
-    "instancia": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-    "estado": "Citada",
-    "lugar": "Sala N° 10 de Comisiones - Valparaíso"
-   }
-  ],
+  "agenda": [],
   "plazo_indicaciones": [],
   "titulo": "Modifica diversos cuerpos legales para suprimir la facultad judicial de ordenar notificaciones por medio de funcionarios de Carabineros",
   "clasificacion": "Núcleo",
@@ -68249,8 +68239,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2024-05-07",
-  "dias_en_etapa": 936,
-  "dias_desde_ingreso": 1300,
+  "dias_en_etapa": 937,
+  "dias_desde_ingreso": 1301,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-24",
@@ -69744,7 +69734,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 936 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 937 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -69760,7 +69750,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 936,
+   "dias": 937,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -69797,7 +69787,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 7 de mayo de 2024 (936 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 7 de mayo de 2024 (937 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 6 de mayo de 2024.",
     "Tiene urgencia simple; el plazo estimado vence el 24 de diciembre.",
     "Último trámite, sin contar urgencias: La Sala acuerda autorizar a la Comisión de Constitución, Legislación, Justicia y Reglamento para discutir en general y en particular el proyecto de ley, con ocasión del trámite reg (24 de julio de 2024).",
@@ -69838,15 +69828,6 @@
   "acot_grupo": "",
   "agenda": [
    {
-    "fecha": "2026-11-24",
-    "horario": "15:00 a 16:00",
-    "camara": "Senado",
-    "tipo": "Comisión",
-    "instancia": "Comisión Mixta para Boletín Nº 15975-25",
-    "estado": "Citada",
-    "lugar": "Sala N° 10, tercer piso, Valparaíso"
-   },
-   {
     "fecha": "2026-12-02",
     "horario": "11:00 a 12:00",
     "camara": "Senado",
@@ -69878,8 +69859,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión Mixta",
   "fecha_inicio_etapa": "2026-06-10",
-  "dias_en_etapa": 172,
-  "dias_desde_ingreso": 1278,
+  "dias_en_etapa": 173,
+  "dias_desde_ingreso": 1279,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -81435,7 +81416,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en Comisión Mixta (comisión Mixta), desde el 10 de junio (172 días).",
+    "Está en Comisión Mixta (comisión Mixta), desde el 10 de junio (173 días).",
     "El Senado lo aprobó en general el 20 de diciembre de 2023 y en particular el 25 de marzo de 2025.",
     "La Cámara de Diputados lo aprobó en general y en particular el 5 de marzo, con modificaciones.",
     "El Senado rechazó las modificaciones el 9 de junio, por lo que se formó una Comisión Mixta.",
@@ -81479,17 +81460,7 @@
   "acot_n": "12",
   "acot_iniciativa": "Protección infraestructura crítica",
   "acot_grupo": "En tramitación al anunciarse",
-  "agenda": [
-   {
-    "fecha": "2026-11-24",
-    "horario": "12:30 a 14:00",
-    "camara": "Senado",
-    "tipo": "Comisión",
-    "instancia": "Comisión de Defensa Nacional",
-    "estado": "Citada",
-    "lugar": "Sala N° 4 de Comisiones, tercer piso, Valparaíso."
-   }
-  ],
+  "agenda": [],
   "plazo_indicaciones": [],
   "titulo": "Para la protección de la infraestructura crítica del país",
   "clasificacion": "Núcleo",
@@ -81512,8 +81483,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Defensa Nacional",
   "fecha_inicio_etapa": "2023-08-02",
-  "dias_en_etapa": 1215,
-  "dias_desde_ingreso": 1215,
+  "dias_en_etapa": 1216,
+  "dias_desde_ingreso": 1216,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -83723,7 +83694,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 1215 días en Comisión de Defensa Nacional."
+    "detalle": "Lleva 1216 días en Comisión de Defensa Nacional."
    }
   ],
   "n_alertas": 2,
@@ -83738,7 +83709,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1215,
+   "dias": 1216,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -83775,7 +83746,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Defensa Nacional, desde el 2 de agosto de 2023 (1215 días).",
+    "Está en primer trámite en el Senado, en la comisión de Defensa Nacional, desde el 2 de agosto de 2023 (1216 días).",
     "El Senado lo aprobó en general el 19 de junio de 2024.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: Segundo informe de comisión de Defensa Nacional. COMPARADO INDICACIONES para trabajo de la Comisón (22 de septiembre).",
@@ -83841,8 +83812,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-08-11",
-  "dias_en_etapa": 110,
-  "dias_desde_ingreso": 1161,
+  "dias_en_etapa": 111,
+  "dias_desde_ingreso": 1162,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-11-30",
@@ -86994,7 +86965,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Discusión inmediata vence el 2026-11-30 (en 1 días)."
+    "detalle": "Discusión inmediata vence el 2026-11-30 (en 0 días)."
    }
   ],
   "n_alertas": 1,
@@ -87011,7 +86982,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 110,
+   "dias": 111,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -87048,7 +87019,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 11 de agosto (110 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 11 de agosto (111 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 11 de agosto.",
     "Tiene urgencia discusión inmediata; el plazo estimado vence el 30 de noviembre.",
     "Último trámite, sin contar urgencias: Por acuerdo de Comités, ratificado por la Sala, se dispone que este proyecto de ley sea conocido por la Comisiones de Constitución, Legislación, Justicia y Reglamento y de Segurida (8 de septiembre).",
@@ -87110,8 +87081,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-03-24",
-  "dias_en_etapa": 250,
-  "dias_desde_ingreso": 1104,
+  "dias_en_etapa": 251,
+  "dias_desde_ingreso": 1105,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -87535,8 +87506,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-09-28",
-  "dias_en_etapa": 62,
-  "dias_desde_ingreso": 1076,
+  "dias_en_etapa": 63,
+  "dias_desde_ingreso": 1077,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-09-09",
   "urgencia_vence_estimado": "2026-09-15",
@@ -91991,8 +91962,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-08-05",
-  "dias_en_etapa": 116,
-  "dias_desde_ingreso": 1049,
+  "dias_en_etapa": 117,
+  "dias_desde_ingreso": 1050,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-08-04",
   "urgencia_vence_estimado": "2026-08-19",
@@ -95966,8 +95937,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión Mixta",
   "fecha_inicio_etapa": "2026-03-25",
-  "dias_en_etapa": 249,
-  "dias_desde_ingreso": 971,
+  "dias_en_etapa": 250,
+  "dias_desde_ingreso": 972,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -101934,7 +101905,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 249 días en Comisión Mixta."
+    "detalle": "Lleva 250 días en Comisión Mixta."
    }
   ],
   "n_alertas": 1,
@@ -101950,7 +101921,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en Comisión Mixta (comisión Mixta), desde el 25 de marzo (249 días).",
+    "Está en Comisión Mixta (comisión Mixta), desde el 25 de marzo (250 días).",
     "El Senado lo aprobó en general el 3 de julio de 2024 y en particular el 27 de agosto de 2024.",
     "La Cámara de Diputados lo aprobó en general el 14 de julio de 2025 y en particular el 6 de enero.",
     "El Senado rechazó las modificaciones el 24 de marzo, por lo que se formó una Comisión Mixta.",
@@ -102015,8 +101986,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-09-09",
-  "dias_en_etapa": 81,
-  "dias_desde_ingreso": 963,
+  "dias_en_etapa": 82,
+  "dias_desde_ingreso": 964,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-02",
   "urgencia_vence_estimado": "2026-10-02",
@@ -103312,8 +103283,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2024-04-15",
-  "dias_en_etapa": 958,
-  "dias_desde_ingreso": 958,
+  "dias_en_etapa": 959,
+  "dias_desde_ingreso": 959,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-03-23",
   "urgencia_vence_estimado": "2026-04-07",
@@ -103428,11 +103399,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 251 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 252 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 958 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 959 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -103446,7 +103417,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 958,
+   "dias": 959,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -103454,7 +103425,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 15 de abril de 2024 (958 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 15 de abril de 2024 (959 días).",
     "Tiene urgencia suma; el plazo estimado venció el 7 de abril.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (23 de abril de 2024)."
    ],
@@ -103511,8 +103482,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2024-04-19",
-  "dias_en_etapa": 954,
-  "dias_desde_ingreso": 954,
+  "dias_en_etapa": 955,
+  "dias_desde_ingreso": 955,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-04-08",
   "urgencia_vence_estimado": "2026-05-08",
@@ -103634,11 +103605,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 235 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 236 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 954 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 955 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -103652,7 +103623,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 954,
+   "dias": 955,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -103660,7 +103631,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 19 de abril de 2024 (954 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 19 de abril de 2024 (955 días).",
     "Tiene urgencia simple; el plazo estimado venció el 8 de mayo.",
     "Último trámite, sin contar urgencias: A petición de la diputada señora Ossandón, la Sala acordó radicar el proyecto en la Comisión de Seguridad Ciudadana (3 de mayo de 2024)."
    ],
@@ -103719,8 +103690,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-06-03",
-  "dias_en_etapa": 179,
-  "dias_desde_ingreso": 948,
+  "dias_en_etapa": 180,
+  "dias_desde_ingreso": 949,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-08",
   "urgencia_vence_estimado": "2026-10-08",
@@ -105881,7 +105852,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -105900,7 +105871,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 179,
+   "dias": 180,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -105937,7 +105908,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 3 de junio (179 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 3 de junio (180 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 3 de junio.",
     "Tiene urgencia simple; el plazo estimado venció el 8 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Seguridad Pública (3 de junio).",
@@ -105999,8 +105970,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Ingreso de observaciones",
   "fecha_inicio_etapa": "2026-11-10",
-  "dias_en_etapa": 19,
-  "dias_desde_ingreso": 930,
+  "dias_en_etapa": 20,
+  "dias_desde_ingreso": 931,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-10-19",
   "urgencia_vence_estimado": "2026-10-25",
@@ -117660,8 +117631,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-06-16",
-  "dias_en_etapa": 166,
-  "dias_desde_ingreso": 928,
+  "dias_en_etapa": 167,
+  "dias_desde_ingreso": 929,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-08",
   "urgencia_vence_estimado": "2026-10-08",
@@ -126276,7 +126247,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    }
   ],
   "n_alertas": 2,
@@ -126291,7 +126262,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 166,
+   "dias": 167,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -126328,7 +126299,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 16 de junio (166 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 16 de junio (167 días).",
     "Tiene urgencia simple; el plazo estimado venció el 8 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Seguridad Pública (16 de junio).",
     "Desde su último avance se han presentado o renovado 4 urgencias."
@@ -126392,8 +126363,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Obras Públicas, Transportes y Telecomunicaciones",
   "fecha_inicio_etapa": "2024-05-14",
-  "dias_en_etapa": 929,
-  "dias_desde_ingreso": 929,
+  "dias_en_etapa": 930,
+  "dias_desde_ingreso": 930,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-09",
   "urgencia_vence_estimado": "2026-12-09",
@@ -127510,7 +127481,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 929 días en Comisión de Obras Públicas, Transportes y Telecomunicaciones."
+    "detalle": "Lleva 930 días en Comisión de Obras Públicas, Transportes y Telecomunicaciones."
    }
   ],
   "n_alertas": 1,
@@ -127524,7 +127495,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 929,
+   "dias": 930,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -127532,7 +127503,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Obras Públicas, Transportes y Telecomunicaciones, desde el 14 de mayo de 2024 (929 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Obras Públicas, Transportes y Telecomunicaciones, desde el 14 de mayo de 2024 (930 días).",
     "La Cámara de Diputados lo aprobó en general el 5 de octubre.",
     "Tiene urgencia simple; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: Discusión general. Aprobado en general (5 de octubre)."
@@ -127595,8 +127566,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2024-05-24",
-  "dias_en_etapa": 919,
-  "dias_desde_ingreso": 919,
+  "dias_en_etapa": 920,
+  "dias_desde_ingreso": 920,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-03-23",
   "urgencia_vence_estimado": "2026-04-22",
@@ -127711,11 +127682,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 251 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 252 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 919 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 920 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -127729,7 +127700,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 919,
+   "dias": 920,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -127737,7 +127708,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 24 de mayo de 2024 (919 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 24 de mayo de 2024 (920 días).",
     "Tiene urgencia simple; el plazo estimado venció el 22 de abril.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (30 de mayo de 2024)."
    ],
@@ -127794,8 +127765,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-03-18",
-  "dias_en_etapa": 256,
-  "dias_desde_ingreso": 893,
+  "dias_en_etapa": 257,
+  "dias_desde_ingreso": 894,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-07-21",
   "urgencia_vence_estimado": "2026-08-20",
@@ -129010,11 +128981,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 131 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 132 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 256 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 257 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -129029,7 +129000,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 256,
+   "dias": 257,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -129066,7 +129037,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 18 de marzo (256 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 18 de marzo (257 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 18 de marzo.",
     "Tiene urgencia simple; el plazo estimado venció el 20 de agosto.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (18 de marzo).",
@@ -129128,8 +129099,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-10-06",
-  "dias_en_etapa": 54,
-  "dias_desde_ingreso": 893,
+  "dias_en_etapa": 55,
+  "dias_desde_ingreso": 894,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-09-21",
   "urgencia_vence_estimado": "2026-10-06",
@@ -132163,7 +132134,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 54 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 55 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -132182,7 +132153,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 54,
+   "dias": 55,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -132219,7 +132190,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de octubre (54 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de octubre (55 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 6 de octubre.",
     "Tiene urgencia suma; el plazo estimado venció el 6 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (6 de octubre)."
@@ -132284,8 +132255,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2025-03-18",
-  "dias_en_etapa": 621,
-  "dias_desde_ingreso": 873,
+  "dias_en_etapa": 622,
+  "dias_desde_ingreso": 874,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -133935,7 +133906,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 621 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 622 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -133948,7 +133919,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 621,
+   "dias": 622,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -133985,7 +133956,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 18 de marzo de 2025 (621 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 18 de marzo de 2025 (622 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 18 de marzo de 2025.",
     "Último trámite, sin contar urgencias: Primer informe de comisión de Seguridad Pública. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (30 de junio de 2025).",
     "Desde su último avance se han presentado o renovado 23 urgencias."
@@ -134048,8 +134019,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-08-05",
-  "dias_en_etapa": 116,
-  "dias_desde_ingreso": 870,
+  "dias_en_etapa": 117,
+  "dias_desde_ingreso": 871,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-08-04",
   "urgencia_vence_estimado": "2026-08-19",
@@ -135153,8 +135124,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2024-10-08",
-  "dias_en_etapa": 782,
-  "dias_desde_ingreso": 863,
+  "dias_en_etapa": 783,
+  "dias_desde_ingreso": 864,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -136106,7 +136077,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 782 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 783 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 1,
@@ -136120,7 +136091,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 782,
+   "dias": 783,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -136157,7 +136128,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 8 de octubre de 2024 (782 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 8 de octubre de 2024 (783 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 7 de octubre de 2024.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (8 de octubre de 2024).",
     "Desde su último avance se han presentado o renovado 3 urgencias."
@@ -136218,8 +136189,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Defensa Nacional",
   "fecha_inicio_etapa": "2026-01-07",
-  "dias_en_etapa": 326,
-  "dias_desde_ingreso": 844,
+  "dias_en_etapa": 327,
+  "dias_desde_ingreso": 845,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-10",
   "urgencia_vence_estimado": "2026-12-10",
@@ -138395,7 +138366,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 326 días en Comisión de Defensa Nacional."
+    "detalle": "Lleva 327 días en Comisión de Defensa Nacional."
    }
   ],
   "n_alertas": 1,
@@ -138410,7 +138381,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 326,
+   "dias": 327,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -138447,7 +138418,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Defensa Nacional, desde el 7 de enero (326 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Defensa Nacional, desde el 7 de enero (327 días).",
     "La Cámara de Diputados lo aprobó en general el 1 de diciembre de 2025 y en particular el 7 de enero.",
     "Tiene urgencia simple; el plazo estimado vence el 10 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Defensa Nacional (7 de enero).",
@@ -138510,8 +138481,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2025-04-15",
-  "dias_en_etapa": 593,
-  "dias_desde_ingreso": 817,
+  "dias_en_etapa": 594,
+  "dias_desde_ingreso": 818,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -140652,7 +140623,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 593 días en Comisión de Seguridad Pública."
+    "detalle": "Lleva 594 días en Comisión de Seguridad Pública."
    }
   ],
   "n_alertas": 1,
@@ -140668,7 +140639,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 593,
+   "dias": 594,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -140705,7 +140676,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 15 de abril de 2025 (593 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 15 de abril de 2025 (594 días).",
     "La Cámara de Diputados lo aprobó en particular el 14 de abril de 2025.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Seguridad Pública (15 de abril de 2025).",
@@ -140770,8 +140741,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2025-04-15",
-  "dias_en_etapa": 593,
-  "dias_desde_ingreso": 809,
+  "dias_en_etapa": 594,
+  "dias_desde_ingreso": 810,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -141863,7 +141834,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 593 días en Comisión de Seguridad Pública."
+    "detalle": "Lleva 594 días en Comisión de Seguridad Pública."
    }
   ],
   "n_alertas": 1,
@@ -141879,7 +141850,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 593,
+   "dias": 594,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -141916,7 +141887,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 15 de abril de 2025 (593 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 15 de abril de 2025 (594 días).",
     "La Cámara de Diputados lo aprobó en particular el 14 de abril de 2025.",
     "Tiene urgencia suma.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Seguridad Pública (15 de abril de 2025)."
@@ -141980,8 +141951,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-04-14",
-  "dias_en_etapa": 229,
-  "dias_desde_ingreso": 781,
+  "dias_en_etapa": 230,
+  "dias_desde_ingreso": 782,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -145195,7 +145166,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 229 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 230 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -145211,7 +145182,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 229,
+   "dias": 230,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -145248,7 +145219,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 14 de abril (229 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 14 de abril (230 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 13 de abril.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (14 de abril).",
@@ -145310,8 +145281,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-04-22",
-  "dias_en_etapa": 221,
-  "dias_desde_ingreso": 745,
+  "dias_en_etapa": 222,
+  "dias_desde_ingreso": 746,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -146526,7 +146497,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 221 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 222 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 1,
@@ -146540,7 +146511,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 221,
+   "dias": 222,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -146577,7 +146548,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 22 de abril (221 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 22 de abril (222 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 22 de abril.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (22 de abril).",
     "Desde su último avance se han presentado o renovado 7 urgencias."
@@ -146639,8 +146610,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-04-08",
-  "dias_en_etapa": 235,
-  "dias_desde_ingreso": 741,
+  "dias_en_etapa": 236,
+  "dias_desde_ingreso": 742,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -149611,8 +149582,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Hacienda",
   "fecha_inicio_etapa": "2025-12-09",
-  "dias_en_etapa": 355,
-  "dias_desde_ingreso": 668,
+  "dias_en_etapa": 356,
+  "dias_desde_ingreso": 669,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-02",
   "urgencia_vence_estimado": "2026-12-02",
@@ -150510,11 +150481,11 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-02 (en 3 días)."
+    "detalle": "Simple vence el 2026-12-02 (en 2 días)."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 355 días en Comisión de Hacienda."
+    "detalle": "Lleva 356 días en Comisión de Hacienda."
    }
   ],
   "n_alertas": 2,
@@ -150530,7 +150501,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 355,
+   "dias": 356,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -150538,7 +150509,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en segundo trámite en la Cámara de Diputados, en la comisión de Hacienda, desde el 9 de diciembre de 2025 (355 días).",
+    "Está en segundo trámite en la Cámara de Diputados, en la comisión de Hacienda, desde el 9 de diciembre de 2025 (356 días).",
     "El Senado lo aprobó en general y en particular el 2 de diciembre de 2025.",
     "Tiene urgencia simple; el plazo estimado vence el 2 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de primer informe de comisión (13 de abril).",
@@ -150604,8 +150575,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2025-03-10",
-  "dias_en_etapa": 629,
-  "dias_desde_ingreso": 629,
+  "dias_en_etapa": 630,
+  "dias_desde_ingreso": 630,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-06-02",
   "urgencia_vence_estimado": "2026-07-02",
@@ -150759,11 +150730,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 180 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 181 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 629 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 630 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -150777,7 +150748,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 629,
+   "dias": 630,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -150785,7 +150756,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 10 de marzo de 2025 (629 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 10 de marzo de 2025 (630 días).",
     "Tiene urgencia simple; el plazo estimado venció el 2 de julio.",
     "Último trámite, sin contar urgencias: A petición del diputado Mauro González, la Sala acordó radicar el proyecto en la Comisión de Seguridad Ciudadana (17 de marzo de 2025)."
    ],
@@ -150844,8 +150815,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-04-08",
-  "dias_en_etapa": 235,
-  "dias_desde_ingreso": 607,
+  "dias_en_etapa": 236,
+  "dias_desde_ingreso": 608,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -151943,8 +151914,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Gobierno, Descentralización y Regionalización",
   "fecha_inicio_etapa": "2026-03-25",
-  "dias_en_etapa": 249,
-  "dias_desde_ingreso": 601,
+  "dias_en_etapa": 250,
+  "dias_desde_ingreso": 602,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-08-18",
   "urgencia_vence_estimado": "2026-09-02",
@@ -154130,7 +154101,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 103 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 104 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -154138,7 +154109,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 249 días en Comisión de Gobierno, Descentralización y Regionalización."
+    "detalle": "Lleva 250 días en Comisión de Gobierno, Descentralización y Regionalización."
    }
   ],
   "n_alertas": 4,
@@ -154153,7 +154124,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 249,
+   "dias": 250,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -154190,7 +154161,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Gobierno, Descentralización y Regionalización, desde el 25 de marzo (249 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Gobierno, Descentralización y Regionalización, desde el 25 de marzo (250 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 24 de marzo.",
     "Tiene urgencia suma; el plazo estimado venció el 2 de septiembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Gobierno, Descentralización y Regionalización (25 de marzo).",
@@ -154253,8 +154224,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-04-14",
-  "dias_en_etapa": 229,
-  "dias_desde_ingreso": 598,
+  "dias_en_etapa": 230,
+  "dias_desde_ingreso": 599,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -154678,7 +154649,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 229 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 230 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -154694,7 +154665,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 229,
+   "dias": 230,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -154731,7 +154702,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 14 de abril (229 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 14 de abril (230 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 13 de abril.",
     "Tiene urgencia suma.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (14 de abril).",
@@ -154792,8 +154763,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Ingreso fallo del Tribunal Constitucional",
   "fecha_inicio_etapa": "2026-10-27",
-  "dias_en_etapa": 33,
-  "dias_desde_ingreso": 566,
+  "dias_en_etapa": 34,
+  "dias_desde_ingreso": 567,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-10-19",
   "urgencia_vence_estimado": "2026-10-25",
@@ -174668,24 +174639,6 @@
   "acot_grupo": "En tramitación al anunciarse",
   "agenda": [
    {
-    "fecha": "2026-11-23",
-    "horario": "10:30 a 12:00",
-    "camara": "Senado",
-    "tipo": "Comisión",
-    "instancia": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-    "estado": "Citada",
-    "lugar": "Sala N° 1 del ex edificio Congreso Nacional, Santiago"
-   },
-   {
-    "fecha": "2026-11-25",
-    "horario": "11:00 a 13:00",
-    "camara": "Senado",
-    "tipo": "Comisión",
-    "instancia": "Comisión de Constitución, Legislación, Justicia y Reglamento",
-    "estado": "Citada",
-    "lugar": "Sala N° 10 de Comisiones - Valparaíso"
-   },
-   {
     "fecha": "2026-11-30",
     "horario": "10:30 a 12:00",
     "camara": "Senado",
@@ -174726,8 +174679,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2025-11-25",
-  "dias_en_etapa": 369,
-  "dias_desde_ingreso": 530,
+  "dias_en_etapa": 370,
+  "dias_desde_ingreso": 531,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -178058,7 +178011,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 369 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 370 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -178075,7 +178028,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 369,
+   "dias": 370,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -178112,7 +178065,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 25 de noviembre de 2025 (369 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 25 de noviembre de 2025 (370 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 25 de noviembre de 2025.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Próxima sesión citada: Comisión de Constitución, Legislación, Justicia y Reglamento, el lunes 30 de noviembre a las 10:30.",
@@ -178176,8 +178129,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Seguridad Ciudadana",
   "fecha_inicio_etapa": "2025-06-24",
-  "dias_en_etapa": 523,
-  "dias_desde_ingreso": 523,
+  "dias_en_etapa": 524,
+  "dias_desde_ingreso": 524,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-04-20",
   "urgencia_vence_estimado": "2026-05-20",
@@ -178306,11 +178259,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 223 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 224 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 523 días en Comisión de Seguridad Ciudadana."
+    "detalle": "Lleva 524 días en Comisión de Seguridad Ciudadana."
    }
   ],
   "n_alertas": 3,
@@ -178324,7 +178277,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 523,
+   "dias": 524,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -178332,7 +178285,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Seguridad Ciudadana, desde el 24 de junio de 2025 (523 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Seguridad Ciudadana, desde el 24 de junio de 2025 (524 días).",
     "Tiene urgencia simple; el plazo estimado venció el 20 de mayo.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Seguridad Ciudadana (7 de julio de 2025)."
    ],
@@ -178389,8 +178342,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-09-01",
-  "dias_en_etapa": 89,
-  "dias_desde_ingreso": 517,
+  "dias_en_etapa": 90,
+  "dias_desde_ingreso": 518,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-11-30",
@@ -181515,7 +181468,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Discusión inmediata vence el 2026-11-30 (en 1 días)."
+    "detalle": "Discusión inmediata vence el 2026-11-30 (en 0 días)."
    },
    {
     "tipo": "Votación rechazada",
@@ -181536,7 +181489,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 104,
+   "dias": 105,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -181573,7 +181526,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 1 de septiembre (89 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 1 de septiembre (90 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 1 de septiembre.",
     "Tiene urgencia discusión inmediata; el plazo estimado vence el 30 de noviembre.",
     "Último trámite, sin contar urgencias: La Sala acuerda autorizar a la Comisión de Seguridad Pública para discutir el proyecto en general y en particular, con ocasión del primer informe (22 de septiembre).",
@@ -181637,8 +181590,8 @@
   "camara_actual": "",
   "instancia_actual": "Desarchivo de proyecto",
   "fecha_inicio_etapa": "2025-07-01",
-  "dias_en_etapa": 516,
-  "dias_desde_ingreso": 516,
+  "dias_en_etapa": 517,
+  "dias_desde_ingreso": 517,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-05-05",
   "urgencia_vence_estimado": "2026-06-04",
@@ -181847,8 +181800,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-03-10",
-  "dias_en_etapa": 264,
-  "dias_desde_ingreso": 515,
+  "dias_en_etapa": 265,
+  "dias_desde_ingreso": 516,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-29",
   "urgencia_vence_estimado": "2026-10-29",
@@ -185035,7 +184988,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 61 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 62 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -185043,7 +184996,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 264 días en Comisión de Seguridad Pública."
+    "detalle": "Lleva 265 días en Comisión de Seguridad Pública."
    }
   ],
   "n_alertas": 4,
@@ -185058,7 +185011,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 264,
+   "dias": 265,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -185095,7 +185048,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 10 de marzo (264 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 10 de marzo (265 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 5 de marzo.",
     "Tiene urgencia simple; el plazo estimado venció el 29 de octubre.",
     "Último trámite, sin contar urgencias: La Sala acuerda autorizar a la Comisión de Seguridad Pública para discutir este proyecto de ley en general y en particular, con ocasión del trámite reglamentario de primer informe (7 de julio).",
@@ -185160,8 +185113,8 @@
   "camara_actual": "",
   "instancia_actual": "Desarchivo de proyecto",
   "fecha_inicio_etapa": "2026-04-14",
-  "dias_en_etapa": 229,
-  "dias_desde_ingreso": 508,
+  "dias_en_etapa": 230,
+  "dias_desde_ingreso": 509,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -186357,8 +186310,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Transportes y Telecomunicaciones",
   "fecha_inicio_etapa": "2026-01-13",
-  "dias_en_etapa": 320,
-  "dias_desde_ingreso": 503,
+  "dias_en_etapa": 321,
+  "dias_desde_ingreso": 504,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -188046,7 +187999,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 320 días en Comisión de Transportes y Telecomunicaciones."
+    "detalle": "Lleva 321 días en Comisión de Transportes y Telecomunicaciones."
    }
   ],
   "n_alertas": 1,
@@ -188062,7 +188015,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 320,
+   "dias": 321,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -188099,7 +188052,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Transportes y Telecomunicaciones, desde el 13 de enero (320 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Transportes y Telecomunicaciones, desde el 13 de enero (321 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 13 de enero.",
     "El Senado lo aprobó en general el 2 de septiembre.",
     "Próxima sesión citada: Comisión de Transportes y Telecomunicaciones, el miércoles 2 de diciembre a las 09:00."
@@ -188166,8 +188119,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Hacienda",
   "fecha_inicio_etapa": "2025-07-22",
-  "dias_en_etapa": 495,
-  "dias_desde_ingreso": 495,
+  "dias_en_etapa": 496,
+  "dias_desde_ingreso": 496,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-06-02",
   "urgencia_vence_estimado": "2026-07-02",
@@ -188317,11 +188270,11 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 180 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 181 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 495 días en Comisión de Hacienda."
+    "detalle": "Lleva 496 días en Comisión de Hacienda."
    }
   ],
   "n_alertas": 3,
@@ -188335,7 +188288,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 495,
+   "dias": 496,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -188343,7 +188296,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Hacienda, desde el 22 de julio de 2025 (495 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Hacienda, desde el 22 de julio de 2025 (496 días).",
     "Tiene urgencia simple; el plazo estimado venció el 2 de julio.",
     "Último trámite, sin contar urgencias: Cuenta, Oficio de la Comisión de Agricultura, Silvicultura y Desarrollo Rural (N° 1296/2025), por el cual solicita recabar el acuerdo de la Sala para que le sea remitido el proyect (21 de agosto de 2025).",
     "Desde su último avance se han presentado o renovado 3 urgencias."
@@ -188401,8 +188354,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación",
   "fecha_inicio_etapa": "2026-09-09",
-  "dias_en_etapa": 81,
-  "dias_desde_ingreso": 480,
+  "dias_en_etapa": 82,
+  "dias_desde_ingreso": 481,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-29",
   "urgencia_vence_estimado": "2026-10-29",
@@ -193238,7 +193191,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 61 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 62 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -193257,7 +193210,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 81,
+   "dias": 82,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -193294,7 +193247,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Cultura, Patrimonio, Artes, Deportes y Recreación, desde el 9 de septiembre (81 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Cultura, Patrimonio, Artes, Deportes y Recreación, desde el 9 de septiembre (82 días).",
     "La Cámara de Diputados lo aprobó en general el 15 de abril y en particular el 9 de septiembre.",
     "Tiene urgencia simple; el plazo estimado venció el 29 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Cultura, Patrimonio, Artes, Deportes y Recreación (9 de septiembre)."
@@ -193356,8 +193309,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2025-10-05",
-  "dias_en_etapa": 420,
-  "dias_desde_ingreso": 420,
+  "dias_en_etapa": 421,
+  "dias_desde_ingreso": 421,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -193559,7 +193512,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 420 días en Comisión de Seguridad Pública."
+    "detalle": "Lleva 421 días en Comisión de Seguridad Pública."
    }
   ],
   "n_alertas": 1,
@@ -193571,7 +193524,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 420,
+   "dias": 421,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -193608,7 +193561,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Seguridad Pública, desde el 5 de octubre de 2025 (420 días).",
+    "Está en primer trámite en el Senado, en la comisión de Seguridad Pública, desde el 5 de octubre de 2025 (421 días).",
     "Último trámite, sin contar urgencias: La Sala acuerda autorizar a la Comisión de Seguridad Pública para discutir en general y particular esta iniciativa, con ocasión del trámite reglamentario de primer informe (27 de octubre de 2025).",
     "Desde su último avance se han presentado o renovado 7 urgencias."
    ],
@@ -193669,8 +193622,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-08-18",
-  "dias_en_etapa": 103,
-  "dias_desde_ingreso": 415,
+  "dias_en_etapa": 104,
+  "dias_desde_ingreso": 416,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -196639,7 +196592,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 103,
+   "dias": 104,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -196676,7 +196629,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 18 de agosto (103 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 18 de agosto (104 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 17 de agosto.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Seguridad Pública (18 de agosto)."
    ],
@@ -196736,8 +196689,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Derechos Humanos, Nacionalidad y Ciudadanía",
   "fecha_inicio_etapa": "2025-12-24",
-  "dias_en_etapa": 340,
-  "dias_desde_ingreso": 340,
+  "dias_en_etapa": 341,
+  "dias_desde_ingreso": 341,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -197615,7 +197568,7 @@
   "alertas": [
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 340 días en Comisión de Derechos Humanos, Nacionalidad y Ciudadanía."
+    "detalle": "Lleva 341 días en Comisión de Derechos Humanos, Nacionalidad y Ciudadanía."
    }
   ],
   "n_alertas": 1,
@@ -197630,7 +197583,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 340,
+   "dias": 341,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -197667,7 +197620,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Derechos Humanos, Nacionalidad y Ciudadanía, desde el 24 de diciembre de 2025 (340 días).",
+    "Está en primer trámite en el Senado, en la comisión de Derechos Humanos, Nacionalidad y Ciudadanía, desde el 24 de diciembre de 2025 (341 días).",
     "El Senado lo aprobó en general el 8 de julio.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: La Sala acuerda abrir un nuevo plazo para presentar indicaciones a este proyecto de ley hasta las 20.00 horas del día de hoy, en la Secretaría de la Comisión de Derechos Humanos, N (1 de septiembre).",
@@ -197734,8 +197687,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-03-18",
-  "dias_en_etapa": 256,
-  "dias_desde_ingreso": 328,
+  "dias_en_etapa": 257,
+  "dias_desde_ingreso": 329,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -201806,8 +201759,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-05-13",
-  "dias_en_etapa": 200,
-  "dias_desde_ingreso": 236,
+  "dias_en_etapa": 201,
+  "dias_desde_ingreso": 237,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-10",
   "urgencia_vence_estimado": "2026-12-10",
@@ -204154,7 +204107,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 200 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 201 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -204169,7 +204122,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 200,
+   "dias": 201,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -204206,7 +204159,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 13 de mayo (200 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 13 de mayo (201 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 13 de mayo.",
     "Tiene urgencia simple; el plazo estimado vence el 10 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (13 de mayo).",
@@ -204270,8 +204223,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-06-22",
-  "dias_en_etapa": 160,
-  "dias_desde_ingreso": 236,
+  "dias_en_etapa": 161,
+  "dias_desde_ingreso": 237,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -233338,8 +233291,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-05-13",
-  "dias_en_etapa": 200,
-  "dias_desde_ingreso": 236,
+  "dias_en_etapa": 201,
+  "dias_desde_ingreso": 237,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-29",
   "urgencia_vence_estimado": "2026-10-29",
@@ -233749,7 +233702,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 200 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 201 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 2,
@@ -233764,7 +233717,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 200,
+   "dias": 201,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -233801,7 +233754,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 13 de mayo (200 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 13 de mayo (201 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 13 de mayo.",
     "Tiene urgencia simple; el plazo estimado venció el 29 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (13 de mayo).",
@@ -233864,8 +233817,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2026-09-30",
-  "dias_en_etapa": 60,
-  "dias_desde_ingreso": 223,
+  "dias_en_etapa": 61,
+  "dias_desde_ingreso": 224,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-16",
   "urgencia_vence_estimado": "2026-12-16",
@@ -234886,7 +234839,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 60,
+   "dias": 61,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -234894,7 +234847,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en segundo trámite, en la Sala de la Cámara de Diputados, desde el 30 de septiembre (60 días).",
+    "Está en segundo trámite, en la Sala de la Cámara de Diputados, desde el 30 de septiembre (61 días).",
     "El Senado lo aprobó en general y en particular el 29 de septiembre.",
     "Tiene urgencia simple; el plazo estimado vence el 16 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta, oficio de la Comisión de Constitución, Legislación, Justicia y Reglamento por el cual solicita recabar el acuerdo de la Sala para que le sea remitido el proyecto. (53/3/202 (18 de noviembre)."
@@ -234959,8 +234912,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-06-24",
-  "dias_en_etapa": 158,
-  "dias_desde_ingreso": 221,
+  "dias_en_etapa": 159,
+  "dias_desde_ingreso": 222,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-11-30",
@@ -236280,7 +236233,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Discusión inmediata vence el 2026-11-30 (en 1 días)."
+    "detalle": "Discusión inmediata vence el 2026-11-30 (en 0 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -236301,7 +236254,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 158,
+   "dias": 159,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -236338,7 +236291,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 24 de junio (158 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 24 de junio (159 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 24 de junio.",
     "Tiene urgencia discusión inmediata; el plazo estimado vence el 30 de noviembre.",
     "Último trámite, sin contar urgencias: Por acuerdo de Comités, ratificado por la Sala, se dispone que este proyecto de ley sea conocido por la Comisiones de Constitución, Legislación, Justicia y Reglamento y de Segurida (8 de septiembre).",
@@ -236400,8 +236353,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-06-02",
-  "dias_en_etapa": 180,
-  "dias_desde_ingreso": 209,
+  "dias_en_etapa": 181,
+  "dias_desde_ingreso": 210,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -237881,8 +237834,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Familia, Infancia y Adolescencia.",
   "fecha_inicio_etapa": "2026-10-28",
-  "dias_en_etapa": 32,
-  "dias_desde_ingreso": 209,
+  "dias_en_etapa": 33,
+  "dias_desde_ingreso": 210,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-10-19",
   "urgencia_vence_estimado": "2026-11-03",
@@ -239138,7 +239091,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
    }
   ],
   "n_alertas": 2,
@@ -239153,7 +239106,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 32,
+   "dias": 33,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -239190,7 +239143,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Familia, Infancia y Adolescencia., desde el 28 de octubre (32 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Familia, Infancia y Adolescencia., desde el 28 de octubre (33 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 28 de octubre.",
     "Tiene urgencia suma; el plazo estimado venció el 3 de noviembre.",
     "Último trámite, sin contar urgencias: La Sala acuerda que el proyecto pase a la Comisión de Mujer y Equidad de Género, una vez que sea despachado por la Comisión de Familia, Infancia y Adolescencia (28 de octubre)."
@@ -239255,8 +239208,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-05-06",
-  "dias_en_etapa": 207,
-  "dias_desde_ingreso": 207,
+  "dias_en_etapa": 208,
+  "dias_desde_ingreso": 208,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-10",
   "urgencia_vence_estimado": "2026-11-16",
@@ -239649,7 +239602,7 @@
    },
    {
     "tipo": "Detenido en la misma etapa",
-    "detalle": "Lleva 207 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
+    "detalle": "Lleva 208 días en Comisión de Constitución, Legislación, Justicia y Reglamento."
    }
   ],
   "n_alertas": 3,
@@ -239663,7 +239616,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 207,
+   "dias": 208,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -239700,7 +239653,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de mayo (207 días).",
+    "Está en primer trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de mayo (208 días).",
     "Tiene urgencia discusión inmediata; el plazo estimado venció el 16 de noviembre.",
     "Último trámite, sin contar urgencias: Primer informe de comisión de la Mujer y Equidad de Género. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (7 de octubre).",
     "Desde su último avance se han presentado o renovado 14 urgencias."
@@ -239762,8 +239715,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-09-01",
-  "dias_en_etapa": 89,
-  "dias_desde_ingreso": 195,
+  "dias_en_etapa": 90,
+  "dias_desde_ingreso": 196,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -241230,8 +241183,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-08-04",
-  "dias_en_etapa": 117,
-  "dias_desde_ingreso": 195,
+  "dias_en_etapa": 118,
+  "dias_desde_ingreso": 196,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -244402,7 +244355,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 117,
+   "dias": 118,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -244439,7 +244392,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 4 de agosto (117 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 4 de agosto (118 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 4 de agosto.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Próxima sesión citada: Comisión de Constitución, Legislación, Justicia y Reglamento, el martes 1 de diciembre a las 10:30.",
@@ -244503,8 +244456,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-11-10",
-  "dias_en_etapa": 19,
-  "dias_desde_ingreso": 198,
+  "dias_en_etapa": 20,
+  "dias_desde_ingreso": 199,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-12-09",
@@ -245802,7 +245755,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 19,
+   "dias": 20,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -245839,7 +245792,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 10 de noviembre (19 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 10 de noviembre (20 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 4 de noviembre.",
     "Tiene urgencia suma; el plazo estimado vence el 9 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (10 de noviembre)."
@@ -245905,8 +245858,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-10-07",
-  "dias_en_etapa": 53,
-  "dias_desde_ingreso": 174,
+  "dias_en_etapa": 54,
+  "dias_desde_ingreso": 175,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-11-30",
@@ -247228,7 +247181,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Discusión inmediata vence el 2026-11-30 (en 1 días)."
+    "detalle": "Discusión inmediata vence el 2026-11-30 (en 0 días)."
    },
    {
     "tipo": "Votación rechazada",
@@ -247280,7 +247233,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en Comisión Mixta (comisión de Constitución, Legislación, Justicia y Reglamento), desde el 7 de octubre (53 días).",
+    "Está en Comisión Mixta (comisión de Constitución, Legislación, Justicia y Reglamento), desde el 7 de octubre (54 días).",
     "La Cámara de Diputados lo rechazó en general el 22 de septiembre.",
     "Hubo insistencia del Senado el 7 de octubre.",
     "Tiene urgencia discusión inmediata; el plazo estimado vence el 30 de noviembre.",
@@ -247346,8 +247299,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-10-06",
-  "dias_en_etapa": 54,
-  "dias_desde_ingreso": 174,
+  "dias_en_etapa": 55,
+  "dias_desde_ingreso": 175,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-09-21",
   "urgencia_vence_estimado": "2026-10-06",
@@ -247678,7 +247631,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 54 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 55 días."
    }
   ],
   "n_alertas": 2,
@@ -247693,7 +247646,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 54,
+   "dias": 55,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -247730,7 +247683,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de octubre (54 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 6 de octubre (55 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 6 de octubre.",
     "Tiene urgencia suma; el plazo estimado venció el 6 de octubre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (6 de octubre)."
@@ -247793,8 +247746,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2026-06-05",
-  "dias_en_etapa": 177,
-  "dias_desde_ingreso": 177,
+  "dias_en_etapa": 178,
+  "dias_desde_ingreso": 178,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-10-28",
   "urgencia_vence_estimado": "2026-11-27",
@@ -248003,7 +247956,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
    }
   ],
   "n_alertas": 2,
@@ -248018,7 +247971,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 177,
+   "dias": 178,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -248026,7 +247979,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 5 de junio (177 días).",
+    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 5 de junio (178 días).",
     "Tiene urgencia simple; el plazo estimado venció el 27 de noviembre.",
     "Último trámite, sin contar urgencias: Cuenta de primer informe de comisión. Queda para tabla (7 de septiembre)."
    ],
@@ -248087,8 +248040,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2026-06-12",
-  "dias_en_etapa": 170,
-  "dias_desde_ingreso": 170,
+  "dias_en_etapa": 171,
+  "dias_desde_ingreso": 171,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-25",
   "urgencia_vence_estimado": "2026-12-10",
@@ -248488,7 +248441,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 170,
+   "dias": 171,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -248496,7 +248449,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 12 de junio (170 días).",
+    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 12 de junio (171 días).",
     "Tiene urgencia suma; el plazo estimado vence el 10 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de primer informe de comisión (26 de octubre).",
     "Desde su último avance se han presentado o renovado 17 urgencias."
@@ -248558,8 +248511,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2026-06-09",
-  "dias_en_etapa": 173,
-  "dias_desde_ingreso": 173,
+  "dias_en_etapa": 174,
+  "dias_desde_ingreso": 174,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-10-28",
   "urgencia_vence_estimado": "2026-11-27",
@@ -248740,7 +248693,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
    }
   ],
   "n_alertas": 2,
@@ -248755,7 +248708,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 173,
+   "dias": 174,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -248763,7 +248716,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 9 de junio (173 días).",
+    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 9 de junio (174 días).",
     "Tiene urgencia simple; el plazo estimado venció el 27 de noviembre.",
     "Último trámite, sin contar urgencias: Cuenta de primer informe de comisión (7 de septiembre)."
    ],
@@ -248824,8 +248777,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2026-06-19",
-  "dias_en_etapa": 163,
-  "dias_desde_ingreso": 163,
+  "dias_en_etapa": 164,
+  "dias_desde_ingreso": 164,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-23",
   "urgencia_vence_estimado": "2026-12-23",
@@ -249218,7 +249171,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 163,
+   "dias": 164,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -249226,7 +249179,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 19 de junio (163 días).",
+    "Está en primer trámite, en la Sala de la Cámara de Diputados, desde el 19 de junio (164 días).",
     "Tiene urgencia simple; el plazo estimado vence el 23 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de primer informe de comisión (26 de octubre)."
    ],
@@ -249289,8 +249242,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Familia, Infancia y Adolescencia.",
   "fecha_inicio_etapa": "2026-10-28",
-  "dias_en_etapa": 32,
-  "dias_desde_ingreso": 160,
+  "dias_en_etapa": 33,
+  "dias_desde_ingreso": 161,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-10-19",
   "urgencia_vence_estimado": "2026-11-03",
@@ -249627,7 +249580,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
    }
   ],
   "n_alertas": 2,
@@ -249642,7 +249595,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 32,
+   "dias": 33,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -249679,7 +249632,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Familia, Infancia y Adolescencia., desde el 28 de octubre (32 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Familia, Infancia y Adolescencia., desde el 28 de octubre (33 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 28 de octubre.",
     "Tiene urgencia suma; el plazo estimado venció el 3 de noviembre.",
     "Último trámite, sin contar urgencias: La Sala acuerda que el proyecto pase a la Comisión de Mujer y Equidad de Género, una vez que sea despachado por la Comisión de Familia, Infancia y Adolescencia (28 de octubre)."
@@ -249720,17 +249673,7 @@
   "acot_n": "",
   "acot_iniciativa": "",
   "acot_grupo": "",
-  "agenda": [
-   {
-    "fecha": "2026-11-25",
-    "horario": "11:00 a 12:30",
-    "camara": "Senado",
-    "tipo": "Comisión",
-    "instancia": "Comisión de Intereses Marítimos, Pesca y Acuicultura",
-    "estado": "Suspendida",
-    "lugar": "Sala N° 1 de Comisiones, Senado Valparaíso."
-   }
-  ],
+  "agenda": [],
   "plazo_indicaciones": [],
   "titulo": "Modifica diversos cuerpos legales, con el objeto de fortalecer la seguridad portuaria ante acciones promovidas por el crimen organizado",
   "clasificacion": "Núcleo",
@@ -249753,8 +249696,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Intereses Marítimos, Pesca y Acuicultura",
   "fecha_inicio_etapa": "2026-06-24",
-  "dias_en_etapa": 158,
-  "dias_desde_ingreso": 158,
+  "dias_en_etapa": 159,
+  "dias_desde_ingreso": 159,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-08",
   "urgencia_vence_estimado": "2026-10-08",
@@ -250130,7 +250073,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    }
   ],
   "n_alertas": 2,
@@ -250144,7 +250087,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 158,
+   "dias": 159,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -250181,7 +250124,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en primer trámite en el Senado, en la comisión de Intereses Marítimos, Pesca y Acuicultura, desde el 24 de junio (158 días).",
+    "Está en primer trámite en el Senado, en la comisión de Intereses Marítimos, Pesca y Acuicultura, desde el 24 de junio (159 días).",
     "El Senado lo aprobó en general el 11 de agosto.",
     "Tiene urgencia simple; el plazo estimado venció el 8 de octubre.",
     "Último trámite, sin contar urgencias: Boletín de indicaciones (7 de septiembre)."
@@ -250246,8 +250189,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Sala",
   "fecha_inicio_etapa": "2026-08-19",
-  "dias_en_etapa": 102,
-  "dias_desde_ingreso": 146,
+  "dias_en_etapa": 103,
+  "dias_desde_ingreso": 147,
   "urgencia_vigente": "Sin urgencia",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -251374,7 +251317,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 102,
+   "dias": 103,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -251382,7 +251325,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en segundo trámite, en la Sala del Senado, desde el 19 de agosto (102 días).",
+    "Está en segundo trámite, en la Sala del Senado, desde el 19 de agosto (103 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 19 de agosto.",
     "Último trámite, sin contar urgencias: Cuenta de primer informe de comisión (29 de septiembre)."
    ],
@@ -251446,8 +251389,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-06-25",
-  "dias_en_etapa": 157,
-  "dias_desde_ingreso": 157,
+  "dias_en_etapa": 158,
+  "dias_desde_ingreso": 158,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-02",
   "urgencia_vence_estimado": "2026-12-02",
@@ -251600,7 +251543,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-02 (en 3 días)."
+    "detalle": "Simple vence el 2026-12-02 (en 2 días)."
    }
   ],
   "n_alertas": 1,
@@ -251615,7 +251558,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 157,
+   "dias": 158,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -251623,7 +251566,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 25 de junio (157 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 25 de junio (158 días).",
     "Tiene urgencia simple; el plazo estimado vence el 2 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (8 de julio).",
     "Desde su último avance se han presentado o renovado 4 urgencias."
@@ -251681,8 +251624,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-06-28",
-  "dias_en_etapa": 154,
-  "dias_desde_ingreso": 154,
+  "dias_en_etapa": 155,
+  "dias_desde_ingreso": 155,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "2026-11-02",
   "urgencia_vence_estimado": "2026-11-17",
@@ -251909,7 +251852,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 154,
+   "dias": 155,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -251917,7 +251860,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 28 de junio (154 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 28 de junio (155 días).",
     "Tiene urgencia suma; el plazo estimado venció el 17 de noviembre.",
     "Último trámite, sin contar urgencias: A petición del diputado Mauro González, la Sala acordó radicar el proyecto en la Comisión de Seguridad Ciudadana (8 de julio).",
     "Desde su último avance se han presentado o renovado 7 urgencias."
@@ -251978,8 +251921,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-08-03",
-  "dias_en_etapa": 118,
-  "dias_desde_ingreso": 118,
+  "dias_en_etapa": 119,
+  "dias_desde_ingreso": 119,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-23",
   "urgencia_vence_estimado": "2026-12-23",
@@ -252247,7 +252190,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 118,
+   "dias": 119,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -252255,7 +252198,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 3 de agosto (118 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 3 de agosto (119 días).",
     "Tiene urgencia simple; el plazo estimado vence el 23 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta, Oficio del Presidente de la República por el cual comunica que accede a la solicitud de refundir el proyecto de ley de su autoría, boletín 18521-07, con los proyectos de le (2 de septiembre).",
     "Desde su último avance se han presentado o renovado 8 urgencias."
@@ -252316,8 +252259,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Ingreso de observaciones",
   "fecha_inicio_etapa": "2026-11-10",
-  "dias_en_etapa": 19,
-  "dias_desde_ingreso": 117,
+  "dias_en_etapa": 20,
+  "dias_desde_ingreso": 118,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-10-28",
   "urgencia_vence_estimado": "2026-11-03",
@@ -258560,8 +258503,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Gobierno Interior Nacionalidad Ciudadanía y Regionalización",
   "fecha_inicio_etapa": "2026-08-04",
-  "dias_en_etapa": 117,
-  "dias_desde_ingreso": 117,
+  "dias_en_etapa": 118,
+  "dias_desde_ingreso": 118,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-16",
   "urgencia_vence_estimado": "2026-12-16",
@@ -258724,7 +258667,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 117,
+   "dias": 118,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -258732,7 +258675,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Gobierno Interior Nacionalidad Ciudadanía y Regionalización, desde el 4 de agosto (117 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Gobierno Interior Nacionalidad Ciudadanía y Regionalización, desde el 4 de agosto (118 días).",
     "Tiene urgencia simple; el plazo estimado vence el 16 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta, Oficio de la Comisión de Gobierno Interior, Nacionalidad, Ciudadanía y Regionalización mediante el cual solicita recabar el acuerdo de la Sala para refundir los proyectos,  (21 de septiembre).",
     "Desde su último avance se han presentado o renovado 4 urgencias."
@@ -258790,8 +258733,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-08-05",
-  "dias_en_etapa": 116,
-  "dias_desde_ingreso": 116,
+  "dias_en_etapa": 117,
+  "dias_desde_ingreso": 117,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-23",
   "urgencia_vence_estimado": "2026-12-23",
@@ -259028,7 +258971,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 116,
+   "dias": 117,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -259036,7 +258979,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 5 de agosto (116 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 5 de agosto (117 días).",
     "Tiene urgencia simple; el plazo estimado vence el 23 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta, Oficio del Presidente de la República por el cual comunica que accede a la solicitud de refundir el proyecto de ley de su autoría, boletín 18521-07, con los proyectos de le (2 de septiembre).",
     "Desde su último avance se han presentado o renovado 7 urgencias."
@@ -259098,8 +259041,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-08-05",
-  "dias_en_etapa": 116,
-  "dias_desde_ingreso": 116,
+  "dias_en_etapa": 117,
+  "dias_desde_ingreso": 117,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-23",
   "urgencia_vence_estimado": "2026-12-23",
@@ -259336,7 +259279,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 116,
+   "dias": 117,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -259344,7 +259287,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 5 de agosto (116 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 5 de agosto (117 días).",
     "Tiene urgencia simple; el plazo estimado vence el 23 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta, Oficio del Presidente de la República por el cual comunica que accede a la solicitud de refundir el proyecto de ley de su autoría, boletín 18521-07, con los proyectos de le (2 de septiembre).",
     "Desde su último avance se han presentado o renovado 7 urgencias."
@@ -259403,8 +259346,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-09-23",
-  "dias_en_etapa": 67,
-  "dias_desde_ingreso": 104,
+  "dias_en_etapa": 68,
+  "dias_desde_ingreso": 105,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-11-30",
@@ -262509,7 +262452,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Discusión inmediata vence el 2026-11-30 (en 1 días)."
+    "detalle": "Discusión inmediata vence el 2026-11-30 (en 0 días)."
    },
    {
     "tipo": "Votación rechazada",
@@ -262530,7 +262473,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 67,
+   "dias": 68,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -262567,7 +262510,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 23 de septiembre (67 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 23 de septiembre (68 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 23 de septiembre.",
     "Tiene urgencia discusión inmediata; el plazo estimado vence el 30 de noviembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (23 de septiembre).",
@@ -262632,8 +262575,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Seguridad Pública",
   "fecha_inicio_etapa": "2026-09-22",
-  "dias_en_etapa": 68,
-  "dias_desde_ingreso": 104,
+  "dias_en_etapa": 69,
+  "dias_desde_ingreso": 105,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-24",
   "urgencia_vence_estimado": "2026-11-30",
@@ -265193,7 +265136,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Discusión inmediata vence el 2026-11-30 (en 1 días)."
+    "detalle": "Discusión inmediata vence el 2026-11-30 (en 0 días)."
    }
   ],
   "n_alertas": 1,
@@ -265210,7 +265153,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 68,
+   "dias": 69,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -265247,7 +265190,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 22 de septiembre (68 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Seguridad Pública, desde el 22 de septiembre (69 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 21 de septiembre.",
     "El Senado lo aprobó en general el 10 de noviembre.",
     "Tiene urgencia discusión inmediata; el plazo estimado vence el 30 de noviembre.",
@@ -265314,8 +265257,8 @@
   "camara_actual": "Senado",
   "instancia_actual": "Comisión de Constitución, Legislación, Justicia y Reglamento",
   "fecha_inicio_etapa": "2026-11-10",
-  "dias_en_etapa": 19,
-  "dias_desde_ingreso": 111,
+  "dias_en_etapa": 20,
+  "dias_desde_ingreso": 112,
   "urgencia_vigente": "Suma",
   "urgencia_vigente_desde": "",
   "urgencia_vence_estimado": "",
@@ -265607,7 +265550,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 19,
+   "dias": 20,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -265644,7 +265587,7 @@
   },
   "resumen": {
    "estado": [
-    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 10 de noviembre (19 días).",
+    "Está en segundo trámite en el Senado, en la comisión de Constitución, Legislación, Justicia y Reglamento, desde el 10 de noviembre (20 días).",
     "La Cámara de Diputados lo aprobó en general y en particular el 4 de noviembre.",
     "Tiene urgencia suma.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Constitución, Legislación, Justicia y Reglamento (10 de noviembre)."
@@ -265709,8 +265652,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-10-20",
-  "dias_en_etapa": 40,
-  "dias_desde_ingreso": 103,
+  "dias_en_etapa": 41,
+  "dias_desde_ingreso": 104,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-09-01",
   "urgencia_vence_estimado": "2026-10-01",
@@ -265894,8 +265837,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Mujeres y Equidad de Género",
   "fecha_inicio_etapa": "2026-08-31",
-  "dias_en_etapa": 90,
-  "dias_desde_ingreso": 90,
+  "dias_en_etapa": 91,
+  "dias_desde_ingreso": 91,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-16",
   "urgencia_vence_estimado": "2026-12-16",
@@ -266090,7 +266033,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 90,
+   "dias": 91,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -266098,7 +266041,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Mujeres y Equidad de Género, desde el 31 de agosto (90 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Mujeres y Equidad de Género, desde el 31 de agosto (91 días).",
     "Tiene urgencia simple; el plazo estimado vence el 16 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta, oficio de la Comisión de Mujeres y Equidad de Género mediante el cual solicita recabar el acuerdo de la Sala para refundir los proyectos, iniciados en mensaje y moción, con (10 de noviembre).",
     "Desde su último avance se han presentado o renovado 4 urgencias."
@@ -266160,8 +266103,8 @@
   "camara_actual": "Cámara de Diputados",
   "instancia_actual": "Comisión de Agricultura, Silvicultura y Desarrollo Rural",
   "fecha_inicio_etapa": "2026-08-24",
-  "dias_en_etapa": 97,
-  "dias_desde_ingreso": 97,
+  "dias_en_etapa": 98,
+  "dias_desde_ingreso": 98,
   "urgencia_vigente": "Simple",
   "urgencia_vigente_desde": "2026-11-23",
   "urgencia_vence_estimado": "2026-12-23",
@@ -266310,7 +266253,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 97,
+   "dias": 98,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -266318,7 +266261,7 @@
   "comision_actual": {},
   "resumen": {
    "estado": [
-    "Está en primer trámite en la Cámara de Diputados, en la comisión de Agricultura, Silvicultura y Desarrollo Rural, desde el 24 de agosto (97 días).",
+    "Está en primer trámite en la Cámara de Diputados, en la comisión de Agricultura, Silvicultura y Desarrollo Rural, desde el 24 de agosto (98 días).",
     "Tiene urgencia simple; el plazo estimado vence el 23 de diciembre.",
     "Último trámite, sin contar urgencias: Cuenta de proyecto. Pasa a Comisión de Agricultura, Silvicultura y Desarrollo Rural (22 de septiembre).",
     "Desde su último avance se han presentado o renovado 3 urgencias."
@@ -266378,8 +266321,8 @@
   "camara_actual": "",
   "instancia_actual": "",
   "fecha_inicio_etapa": "2026-11-12",
-  "dias_en_etapa": 17,
-  "dias_desde_ingreso": 55,
+  "dias_en_etapa": 18,
+  "dias_desde_ingreso": 56,
   "urgencia_vigente": "Discusión inmediata",
   "urgencia_vigente_desde": "2026-11-10",
   "urgencia_vence_estimado": "2026-11-16",
