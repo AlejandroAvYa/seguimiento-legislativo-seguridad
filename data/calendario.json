@@ -539,7 +539,13 @@
    "senado_comisiones_seguidos": 0,
    "camara_comisiones": 0,
    "camara_comisiones_seguidos": 0,
-   "feriados": [],
+   "feriados": [
+    {
+     "fecha": "2027-01-01",
+     "nombre": "Año Nuevo",
+     "fuente": "api.boostr.cl"
+    }
+   ],
    "urgencias_vencen": []
   }
  ],
@@ -621,6 +627,91 @@
   },
   {
    "fecha": "2026-12-25",
+   "nombre": "Navidad",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-01-01",
+   "nombre": "Año Nuevo",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-03-26",
+   "nombre": "Viernes Santo",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-03-27",
+   "nombre": "Sábado Santo",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-05-01",
+   "nombre": "Día Nacional del Trabajo",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-05-21",
+   "nombre": "Día de las Glorias Navales",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-06-21",
+   "nombre": "Día Nacional de los Pueblos Indígenas",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-06-28",
+   "nombre": "San Pedro y San Pablo",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-07-16",
+   "nombre": "Día de la Virgen del Carmen",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-08-15",
+   "nombre": "Asunción de la Virgen",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-09-17",
+   "nombre": "Feriado Adicional Fiestas Patrias",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-09-18",
+   "nombre": "Independencia Nacional",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-09-19",
+   "nombre": "Día de las Glorias del Ejército",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-10-11",
+   "nombre": "Encuentro de Dos Mundos",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-10-31",
+   "nombre": "Día de las Iglesias Evangélicas y Protestantes",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-11-01",
+   "nombre": "Día de Todos los Santos",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-12-08",
+   "nombre": "Inmaculada Concepción",
+   "fuente": "api.boostr.cl"
+  },
+  {
+   "fecha": "2027-12-25",
    "nombre": "Navidad",
    "fuente": "api.boostr.cl"
   }
@@ -1229,12 +1320,12 @@
   {
    "fecha": "2026-11-30",
    "tipo": "Ordinaria",
-   "estado": "Citada"
+   "estado": "Celebrada"
   },
   {
    "fecha": "2026-12-01",
    "tipo": "Ordinaria",
-   "estado": "Citada"
+   "estado": "Celebrada"
   },
   {
    "fecha": "2026-12-02",

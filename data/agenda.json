@@ -188,20 +188,6 @@
    "seguidos": []
   },
   {
-   "camara": "Cámara de Diputados",
-   "tipo": "Sala",
-   "fecha": "2026-12-01",
-   "instancia": "Sala de la Cámara · sesión ordinaria N° 101",
-   "estado": "Citada",
-   "horario": "10:00 a 14:00",
-   "lugar": "",
-   "materia": "",
-   "boletines": [],
-   "invitados": [],
-   "link": "",
-   "seguidos": []
-  },
-  {
    "camara": "Senado",
    "tipo": "Comisión",
    "fecha": "2026-12-01",
@@ -483,6 +469,37 @@
   }
  ],
  "noticias_camara": [
+  {
+   "fecha": "2026-12-01",
+   "titulo": "Despachan ampliación de “Ley del mono”",
+   "link": "https://www.camara.cl/cms/2026/12/01/despachan-ampliacion-de-ley-del-mono/",
+   "tipo": "Sala",
+   "resumen": "La propuesta, analizada según las modificaciones del Senado y enviada al Ejecutivo para su promulgación, amplía la vigencia y alcance de este régimen excepcional de regularización de viviendas.",
+   "temas": [
+    "Dirección de Obras Municipales",
+    "Ley del mono",
+    "Microempresas",
+    "Regularización de viviendas",
+    "Viviendas"
+   ],
+   "boletines": [],
+   "seguidos": []
+  },
+  {
+   "fecha": "2026-12-01",
+   "titulo": "Administradores de condominios podrán emitir certificados de residencia",
+   "link": "https://www.camara.cl/cms/2026/12/01/administradores-de-condominios-podran-emitir-certificados-de-residencia/",
+   "tipo": "Sala",
+   "resumen": "La propuesta define el plazo para que los administradores emitan estos certificados, una vez presentada la petición y verificada la calidad del solicitante de copropietario, arrendatario u ocupante.",
+   "temas": [
+    "#Viviendas",
+    "Certificado de residencia",
+    "Condominios",
+    "Simplificación de trámites"
+   ],
+   "boletines": [],
+   "seguidos": []
+  },
   {
    "fecha": "2026-11-30",
    "titulo": "Acusación constitucional y Registro de actos vandálicos en tabla de la Cámara",
@@ -930,37 +947,6 @@
     "instalación SLEP",
     "Ley Sistema Educación Pública",
     "SLEP"
-   ],
-   "boletines": [],
-   "seguidos": []
-  },
-  {
-   "fecha": "2026-11-09",
-   "titulo": "Presupuesto 2027 y proyecto SLEP en la tabla de la Cámara para esta semana",
-   "link": "https://www.camara.cl/cms/2026/11/09/presupuesto-2027-y-proyecto-slep-en-la-tabla-de-la-camara-para-esta-semana/",
-   "tipo": "Tabla de la Sala",
-   "resumen": "Este lunes 9, la Sala desarrollará dos sesiones. Una abordará, en general, el Presupuesto 2027; y la otra, será para tramitar un ajuste en la implementación de los servicios locales de educación pública.",
-   "temas": [
-    "presupuesto 2027",
-    "SLEP",
-    "tabla de a sala"
-   ],
-   "boletines": [],
-   "seguidos": []
-  },
-  {
-   "fecha": "2026-11-09",
-   "titulo": "Sala de la Cámara aprobó en general Presupuesto 2027",
-   "link": "https://www.camara.cl/cms/2026/11/09/sala-de-la-camara-aprobo-en-general-presupuesto-2027/",
-   "tipo": "Sala",
-   "resumen": "La discusión en particular se iniciará en la sesión del martes, convocada entre las 14:00 y las 23:00 hrs. y seguirá el miércoles, entre las 09:30 y las 23:30 hrs.; y el jueves, a partir de las 9:30 hasta total despacho.",
-   "temas": [
-    "discusión presupuestaria",
-    "Erario nacional",
-    "Ley Presupuesto 2027",
-    "Presupuesto de la Nación",
-    "Presupuesto Kast",
-    "rebajas en educación"
    ],
    "boletines": [],
    "seguidos": []
