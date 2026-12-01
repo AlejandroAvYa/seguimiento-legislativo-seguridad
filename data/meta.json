@@ -7,42 +7,39 @@
  "inicio_gobierno": "2026-03-11",
  "fuentes": {
   "senado": {
-   "estado": "ok",
+   "estado": "sin conexión: se muestran los últimos datos obtenidos",
    "ultima_consulta_exitosa": "2026-11-30",
-   "ultima_hora_exitosa": "2026-11-30 08:41"
+   "ultima_hora_exitosa": "2026-11-30 08:41",
+   "servicio_web_sin_respuesta_desde": "2026-11-30 23:14"
   },
   "camara_votaciones": {
-   "estado": "ok",
+   "estado": "sin conexión: HTTPError",
    "ultima_consulta_exitosa": "2026-11-30"
   },
   "partidos": {
-   "estado": "senadores ok, comisiones ok, diputados ok"
+   "estado": "datos del día"
   },
   "calendario": {
-   "estado": "Cámara ok, Senado ok"
+   "estado": "Cámara sin conexión (HTTPError), Senado sin conexión (HTTPError)"
   },
   "agenda": {
-   "estado": "ok",
+   "estado": "parcial",
    "detalle": {
     "senado_citaciones": {
-     "estado": "ok",
-     "n": 24
+     "estado": "sin conexión: HTTPError"
     },
     "senado_sala": {
-     "estado": "ok",
-     "n": 1
+     "estado": "sin conexión: HTTPError"
     },
     "camara_sala": {
-     "estado": "ok",
-     "n": 3
+     "estado": "sin conexión: HTTPError"
     },
     "senado_plazos": {
-     "estado": "ok",
-     "n": 1
+     "estado": "sin conexión: HTTPError"
     },
     "camara_prensa": {
      "estado": "ok",
-     "n": 28
+     "n": 31
     }
    },
    "ultima_consulta_exitosa": "2026-11-30"
