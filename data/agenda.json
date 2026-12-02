@@ -358,7 +358,7 @@
    "fecha": "2026-12-02",
    "instancia": "Sala de la Cámara · sesión ordinaria N° 102",
    "estado": "Citada",
-   "horario": "10:00 a 14:00",
+   "horario": "10:08 a 14:00",
    "lugar": "",
    "materia": "",
    "boletines": [],
@@ -456,6 +456,20 @@
    ],
    "invitados": [],
    "seguidos": []
+  },
+  {
+   "camara": "Cámara de Diputados",
+   "tipo": "Sala",
+   "fecha": "2026-12-14",
+   "instancia": "Sala de la Cámara · sesión ordinaria N° 103",
+   "estado": "Citada",
+   "horario": "17:00 a 19:00",
+   "lugar": "",
+   "materia": "",
+   "boletines": [],
+   "invitados": [],
+   "link": "",
+   "seguidos": []
   }
  ],
  "plazos_indicaciones": [
@@ -496,6 +510,22 @@
     "Certificado de residencia",
     "Condominios",
     "Simplificación de trámites"
+   ],
+   "boletines": [],
+   "seguidos": []
+  },
+  {
+   "fecha": "2026-12-01",
+   "titulo": "Comisión inicia discusión de cambios en procedimientos de justicia civil",
+   "link": "https://www.camara.cl/cms/2026/12/01/comision-inicia-discusion-de-cambios-en-procedimientos-de-justicia-civil/",
+   "tipo": "Comisión",
+   "resumen": "El proyecto presentado por el gobierno busca acortar la tramitación de las causas que al año 2025 eran más de un millón. El ministro de Justicia informó que se retomará el debate de la reforma al procedimiento civil el próximo año.",
+   "temas": [
+    "Código de Procedimiento Civil",
+    "Comisión de Constitución, Legislación, Justicia y Reglamento",
+    "justicia civil",
+    "notificaciones electrónicas",
+    "tribunales ordinarios"
    ],
    "boletines": [],
    "seguidos": []
@@ -932,21 +962,6 @@
     "Ministerio de Educación",
     "Ministerio de Justicia",
     "Rabat"
-   ],
-   "boletines": [],
-   "seguidos": []
-  },
-  {
-   "fecha": "2026-11-10",
-   "titulo": "A ley facultad presidencial para postergar instalación de los SLEP",
-   "link": "https://www.camara.cl/cms/2026/11/10/a-ley-facultad-presidencial-para-postergar-instalacion-de-los-slep/",
-   "tipo": "Sala",
-   "resumen": "La norma aprobada permite al Presidente de la República recalendarizar la instalación de los SLEP, con plazo tope al 31 de diciembre de 2030.",
-   "temas": [
-    "Educación",
-    "instalación SLEP",
-    "Ley Sistema Educación Pública",
-    "SLEP"
    ],
    "boletines": [],
    "seguidos": []
