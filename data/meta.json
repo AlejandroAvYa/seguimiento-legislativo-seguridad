@@ -1,7 +1,7 @@
 {
  "fuente": "Servicio web de tramitación del Senado (tramitacion.senado.cl/wspublico)",
- "fecha_verificacion": "2026-12-03",
- "ultima_actualizacion_datos": "2026-12-03 15:14",
+ "fecha_verificacion": "2026-12-04",
+ "ultima_actualizacion_datos": "2026-12-04 06:43",
  "n_proyectos": 92,
  "n_en_tramitacion": 72,
  "inicio_gobierno": "2026-03-11",
@@ -14,7 +14,7 @@
   },
   "camara_votaciones": {
    "estado": "ok",
-   "ultima_consulta_exitosa": "2026-12-03"
+   "ultima_consulta_exitosa": "2026-12-04"
   },
   "partidos": {
    "estado": "senadores sin conexión (HTTPError), comisiones sin conexión (HTTPError), diputados ok"
@@ -40,10 +40,10 @@
     },
     "camara_prensa": {
      "estado": "ok",
-     "n": 31
+     "n": 29
     }
    },
-   "ultima_consulta_exitosa": "2026-12-03"
+   "ultima_consulta_exitosa": "2026-12-04"
   }
  }
 }

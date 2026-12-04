@@ -144,7 +144,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 239 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 240 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -162,7 +162,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 3074,
+   "dias": 3075,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -1379,7 +1379,7 @@
      },
      {
       "partido": "IND",
-      "si": 17,
+      "si": 16,
       "no": 4,
       "abstencion": 2,
       "otros": 2
@@ -1491,6 +1491,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -2300,7 +2307,7 @@
       "si": 19,
       "no": 0,
       "abstencion": 3,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -2413,6 +2420,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -2451,7 +2465,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 86 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 87 días."
    }
   ],
   "n_alertas": 2,
@@ -2466,7 +2480,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 177,
+   "dias": 178,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -3911,7 +3925,7 @@
      {
       "partido": "IND",
       "si": 24,
-      "no": 7,
+      "no": 6,
       "abstencion": 3,
       "otros": 0
      },
@@ -4047,6 +4061,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -4081,7 +4102,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -4106,7 +4127,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 1051,
+   "dias": 1052,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -5388,7 +5409,7 @@
      },
      {
       "partido": "IND",
-      "si": 14,
+      "si": 13,
       "no": 1,
       "abstencion": 8,
       "otros": 3
@@ -5500,6 +5521,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -6309,7 +6337,7 @@
       "si": 20,
       "no": 1,
       "abstencion": 2,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -6422,6 +6450,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -6460,7 +6495,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 59 días."
    }
   ],
   "n_alertas": 2,
@@ -6475,7 +6510,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 58,
+   "dias": 59,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -6742,7 +6777,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 184 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 185 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -6760,7 +6795,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1563,
+   "dias": 1564,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -8134,7 +8169,7 @@
       "si": 21,
       "no": 2,
       "abstencion": 0,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -8247,6 +8282,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -9052,7 +9094,7 @@
       "si": 18,
       "no": 4,
       "abstencion": 1,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -9165,6 +9207,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -9970,7 +10019,7 @@
       "si": 19,
       "no": 3,
       "abstencion": 1,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -10083,6 +10132,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -10888,7 +10944,7 @@
       "si": 19,
       "no": 2,
       "abstencion": 2,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -11001,6 +11057,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -11806,7 +11869,7 @@
       "si": 18,
       "no": 4,
       "abstencion": 1,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -11919,6 +11982,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -12724,7 +12794,7 @@
       "si": 19,
       "no": 4,
       "abstencion": 0,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -12837,6 +12907,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -13642,7 +13719,7 @@
       "si": 23,
       "no": 0,
       "abstencion": 0,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -13755,6 +13832,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -15349,7 +15433,7 @@
      {
       "partido": "IND",
       "si": 20,
-      "no": 9,
+      "no": 8,
       "abstencion": 1,
       "otros": 8
      },
@@ -15474,6 +15558,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -16275,7 +16366,7 @@
       "partido": "IND",
       "si": 20,
       "no": 7,
-      "abstencion": 3,
+      "abstencion": 2,
       "otros": 8
      },
      {
@@ -16402,6 +16493,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -17200,7 +17298,7 @@
       "partido": "IND",
       "si": 17,
       "no": 4,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 13
      },
      {
@@ -17334,6 +17432,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -18132,7 +18237,7 @@
       "partido": "IND",
       "si": 17,
       "no": 4,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 14
      },
      {
@@ -18266,6 +18371,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -19064,7 +19176,7 @@
       "partido": "IND",
       "si": 17,
       "no": 5,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 13
      },
      {
@@ -19198,6 +19310,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -19996,7 +20115,7 @@
       "partido": "IND",
       "si": 18,
       "no": 2,
-      "abstencion": 3,
+      "abstencion": 2,
       "otros": 13
      },
      {
@@ -20130,6 +20249,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -20928,7 +21054,7 @@
       "partido": "IND",
       "si": 19,
       "no": 3,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 13
      },
      {
@@ -21062,6 +21188,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -21860,7 +21993,7 @@
       "partido": "IND",
       "si": 17,
       "no": 5,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 13
      },
      {
@@ -21994,6 +22127,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -22792,7 +22932,7 @@
       "partido": "IND",
       "si": 20,
       "no": 2,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 13
      },
      {
@@ -22927,6 +23067,13 @@
       "no": 1,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    }
@@ -22961,7 +23108,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-10 (en 7 días)."
+    "detalle": "Simple vence el 2026-12-10 (en 6 días)."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -22982,7 +23129,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 429,
+   "dias": 430,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -24055,7 +24202,7 @@
      {
       "partido": "IND",
       "si": 21,
-      "no": 8,
+      "no": 7,
       "abstencion": 3,
       "otros": 10
      },
@@ -24173,6 +24320,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -24973,7 +25127,7 @@
      {
       "partido": "IND",
       "si": 21,
-      "no": 8,
+      "no": 7,
       "abstencion": 3,
       "otros": 10
      },
@@ -25091,6 +25245,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -25891,7 +26052,7 @@
      {
       "partido": "IND",
       "si": 0,
-      "no": 23,
+      "no": 22,
       "abstencion": 3,
       "otros": 10
      },
@@ -26023,6 +26184,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -26823,7 +26991,7 @@
      {
       "partido": "IND",
       "si": 10,
-      "no": 12,
+      "no": 11,
       "abstencion": 4,
       "otros": 10
      },
@@ -26959,6 +27127,13 @@
       "no": 1,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -27007,7 +27182,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 330,
+   "dias": 331,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -27230,7 +27405,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1430,
+   "dias": 1431,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -29927,7 +30102,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 38,
+      "si": 37,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -30074,6 +30249,13 @@
      },
      {
       "partido": "PRI",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -30819,7 +31001,7 @@
      {
       "partido": "IND",
       "si": 19,
-      "no": 19,
+      "no": 18,
       "abstencion": 0,
       "otros": 0
      },
@@ -30967,6 +31149,13 @@
       "partido": "PRI",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -31709,7 +31898,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 30,
+      "si": 29,
       "no": 7,
       "abstencion": 1,
       "otros": 0
@@ -31856,6 +32045,13 @@
      },
      {
       "partido": "PRI",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -32600,7 +32796,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 18,
+      "si": 17,
       "no": 20,
       "abstencion": 0,
       "otros": 0
@@ -32749,6 +32945,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -33491,7 +33694,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 22,
+      "si": 21,
       "no": 15,
       "abstencion": 1,
       "otros": 0
@@ -33640,6 +33843,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -34377,7 +34587,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 20,
+      "si": 19,
       "no": 18,
       "abstencion": 0,
       "otros": 0
@@ -34526,6 +34736,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -35268,7 +35485,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 23,
+      "si": 22,
       "no": 13,
       "abstencion": 2,
       "otros": 0
@@ -35417,6 +35634,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -36159,7 +36383,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 32,
+      "si": 31,
       "no": 6,
       "abstencion": 0,
       "otros": 0
@@ -36306,6 +36530,13 @@
      },
      {
       "partido": "PRI",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -37050,7 +37281,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 23,
+      "si": 22,
       "no": 13,
       "abstencion": 2,
       "otros": 0
@@ -37199,6 +37430,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -37941,7 +38179,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 20,
+      "si": 19,
       "no": 18,
       "abstencion": 0,
       "otros": 0
@@ -38090,6 +38328,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -38832,7 +39077,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 38,
+      "si": 37,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -38979,6 +39224,13 @@
      },
      {
       "partido": "PRI",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -39723,7 +39975,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 19,
+      "si": 18,
       "no": 18,
       "abstencion": 1,
       "otros": 0
@@ -39872,6 +40124,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -40615,7 +40874,7 @@
      {
       "partido": "IND",
       "si": 20,
-      "no": 18,
+      "no": 17,
       "abstencion": 0,
       "otros": 0
      },
@@ -40763,6 +41022,13 @@
       "partido": "PRI",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -41505,7 +41771,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 16,
+      "si": 15,
       "no": 19,
       "abstencion": 3,
       "otros": 0
@@ -41654,6 +41920,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -42396,7 +42669,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 18,
+      "si": 17,
       "no": 19,
       "abstencion": 1,
       "otros": 0
@@ -42545,6 +42818,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -43287,7 +43567,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 17,
+      "si": 16,
       "no": 19,
       "abstencion": 2,
       "otros": 0
@@ -43436,6 +43716,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -44179,7 +44466,7 @@
      {
       "partido": "IND",
       "si": 21,
-      "no": 16,
+      "no": 15,
       "abstencion": 1,
       "otros": 0
      },
@@ -44327,6 +44614,13 @@
       "partido": "PRI",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -45070,7 +45364,7 @@
      {
       "partido": "IND",
       "si": 20,
-      "no": 17,
+      "no": 16,
       "abstencion": 1,
       "otros": 0
      },
@@ -45218,6 +45512,13 @@
       "partido": "PRI",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -45961,7 +46262,7 @@
      {
       "partido": "IND",
       "si": 20,
-      "no": 17,
+      "no": 16,
       "abstencion": 1,
       "otros": 0
      },
@@ -46109,6 +46410,13 @@
       "partido": "PRI",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -46851,7 +47159,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 19,
+      "si": 18,
       "no": 19,
       "abstencion": 0,
       "otros": 0
@@ -47000,6 +47308,13 @@
       "partido": "PRI",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -47800,7 +48115,7 @@
       "si": 32,
       "no": 1,
       "abstencion": 0,
-      "otros": 9
+      "otros": 8
      },
      {
       "partido": "FA",
@@ -47916,6 +48231,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -48718,7 +49040,7 @@
       "si": 30,
       "no": 3,
       "abstencion": 0,
-      "otros": 9
+      "otros": 8
      },
      {
       "partido": "FA",
@@ -48834,6 +49156,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -49636,7 +49965,7 @@
       "si": 22,
       "no": 8,
       "abstencion": 3,
-      "otros": 9
+      "otros": 8
      },
      {
       "partido": "FA",
@@ -49752,6 +50081,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -50554,7 +50890,7 @@
       "si": 29,
       "no": 3,
       "abstencion": 1,
-      "otros": 9
+      "otros": 8
      },
      {
       "partido": "FA",
@@ -50670,6 +51006,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -51472,7 +51815,7 @@
       "si": 21,
       "no": 10,
       "abstencion": 2,
-      "otros": 9
+      "otros": 8
      },
      {
       "partido": "FA",
@@ -51588,6 +51931,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -52390,7 +52740,7 @@
       "si": 28,
       "no": 5,
       "abstencion": 0,
-      "otros": 9
+      "otros": 8
      },
      {
       "partido": "FA",
@@ -52506,6 +52856,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -53307,7 +53664,7 @@
       "partido": "IND",
       "si": 31,
       "no": 2,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 8
      },
      {
@@ -53428,6 +53785,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -54225,7 +54589,7 @@
       "partido": "IND",
       "si": 12,
       "no": 21,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 8
      },
      {
@@ -54346,6 +54710,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -55143,7 +55514,7 @@
       "partido": "IND",
       "si": 29,
       "no": 4,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 8
      },
      {
@@ -55264,6 +55635,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -56061,7 +56439,7 @@
       "partido": "IND",
       "si": 13,
       "no": 8,
-      "abstencion": 13,
+      "abstencion": 12,
       "otros": 8
      },
      {
@@ -56182,6 +56560,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -56979,7 +57364,7 @@
       "partido": "IND",
       "si": 14,
       "no": 13,
-      "abstencion": 7,
+      "abstencion": 6,
       "otros": 8
      },
      {
@@ -57100,6 +57485,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -57897,7 +58289,7 @@
       "partido": "IND",
       "si": 13,
       "no": 4,
-      "abstencion": 17,
+      "abstencion": 16,
       "otros": 8
      },
      {
@@ -58018,6 +58410,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -58815,7 +59214,7 @@
       "partido": "IND",
       "si": 12,
       "no": 19,
-      "abstencion": 3,
+      "abstencion": 2,
       "otros": 8
      },
      {
@@ -58936,6 +59335,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -59733,7 +60139,7 @@
       "partido": "IND",
       "si": 27,
       "no": 5,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 8
      },
      {
@@ -59854,6 +60260,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -60651,7 +61064,7 @@
       "partido": "IND",
       "si": 11,
       "no": 21,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 8
      },
      {
@@ -60772,6 +61185,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -61569,7 +61989,7 @@
       "partido": "IND",
       "si": 14,
       "no": 18,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 8
      },
      {
@@ -61690,6 +62110,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -62487,7 +62914,7 @@
       "partido": "IND",
       "si": 13,
       "no": 19,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 8
      },
      {
@@ -62608,6 +63035,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -63405,7 +63839,7 @@
       "partido": "IND",
       "si": 11,
       "no": 21,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 8
      },
      {
@@ -63526,6 +63960,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -64323,7 +64764,7 @@
       "partido": "IND",
       "si": 12,
       "no": 20,
-      "abstencion": 2,
+      "abstencion": 1,
       "otros": 8
      },
      {
@@ -64444,6 +64885,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -65241,7 +65689,7 @@
       "partido": "IND",
       "si": 29,
       "no": 4,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 8
      },
      {
@@ -65362,6 +65810,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -66165,7 +66620,7 @@
      {
       "partido": "IND",
       "si": 19,
-      "no": 5,
+      "no": 4,
       "abstencion": 0,
       "otros": 2
      },
@@ -66278,6 +66733,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -66525,7 +66987,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1332,
+   "dias": 1333,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -68163,7 +68625,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    }
   ],
   "n_alertas": 1,
@@ -68180,7 +68642,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 8,
+   "dias": 9,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -69765,7 +70227,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 940,
+   "dias": 941,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -73784,7 +74246,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 24,
+      "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 12
@@ -73921,6 +74383,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -74716,7 +75185,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 25,
+      "si": 24,
       "no": 0,
       "abstencion": 0,
       "otros": 11
@@ -74853,6 +75322,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -75648,7 +76124,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 14,
+      "si": 13,
       "no": 9,
       "abstencion": 3,
       "otros": 10
@@ -75785,6 +76261,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -76580,7 +77063,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 14,
+      "si": 13,
       "no": 9,
       "abstencion": 3,
       "otros": 10
@@ -76717,6 +77200,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -77512,7 +78002,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 9,
       "abstencion": 2,
       "otros": 10
@@ -77649,6 +78139,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -78444,7 +78941,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 9,
       "abstencion": 2,
       "otros": 10
@@ -78581,6 +79078,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -79376,7 +79880,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 9,
       "abstencion": 2,
       "otros": 10
@@ -79513,6 +80017,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -80308,7 +80819,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 9,
       "abstencion": 2,
       "otros": 10
@@ -80445,6 +80956,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -81240,7 +81758,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 14,
+      "si": 13,
       "no": 9,
       "abstencion": 3,
       "otros": 10
@@ -81377,6 +81895,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -83703,7 +84228,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -83727,7 +84252,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1219,
+   "dias": 1220,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -84997,7 +85522,7 @@
      },
      {
       "partido": "IND",
-      "si": 18,
+      "si": 17,
       "no": 4,
       "abstencion": 0,
       "otros": 3
@@ -85109,6 +85634,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -85915,7 +86447,7 @@
      },
      {
       "partido": "IND",
-      "si": 13,
+      "si": 12,
       "no": 9,
       "abstencion": 0,
       "otros": 3
@@ -86027,6 +86559,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -86833,7 +87372,7 @@
      },
      {
       "partido": "IND",
-      "si": 17,
+      "si": 16,
       "no": 5,
       "abstencion": 0,
       "otros": 3
@@ -86949,6 +87488,13 @@
       "no": 1,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -86999,7 +87545,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 114,
+   "dias": 115,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -89899,7 +90445,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 27,
+      "si": 26,
       "no": 0,
       "abstencion": 0,
       "otros": 9
@@ -90032,6 +90578,13 @@
      },
      {
       "partido": "PH",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -90831,7 +91384,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 20,
+      "si": 19,
       "no": 4,
       "abstencion": 1,
       "otros": 11
@@ -90968,6 +91521,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -91773,7 +92333,7 @@
       "si": 20,
       "no": 0,
       "abstencion": 0,
-      "otros": 6
+      "otros": 5
      },
      {
       "partido": "FA",
@@ -91886,6 +92446,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -93912,7 +94479,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 37,
+      "si": 36,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -94024,6 +94591,13 @@
      },
      {
       "partido": "PH",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -94833,7 +95407,7 @@
       "si": 4,
       "no": 19,
       "abstencion": 1,
-      "otros": 1
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -94946,6 +95520,13 @@
       "no": 1,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -95748,7 +96329,7 @@
      },
      {
       "partido": "IND",
-      "si": 24,
+      "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 1
@@ -95860,6 +96441,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -98045,7 +98633,7 @@
       "si": 25,
       "no": 0,
       "abstencion": 0,
-      "otros": 13
+      "otros": 12
      },
      {
       "partido": "FA",
@@ -98168,6 +98756,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -98970,7 +99565,7 @@
       "si": 25,
       "no": 0,
       "abstencion": 0,
-      "otros": 13
+      "otros": 12
      },
      {
       "partido": "FA",
@@ -99093,6 +99688,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -99895,7 +100497,7 @@
       "si": 15,
       "no": 3,
       "abstencion": 7,
-      "otros": 13
+      "otros": 12
      },
      {
       "partido": "FA",
@@ -100018,6 +100620,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 0,
       "abstencion": 0,
@@ -100817,7 +101426,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 31,
+      "si": 30,
       "no": 0,
       "abstencion": 0,
       "otros": 5
@@ -100950,6 +101559,13 @@
      },
      {
       "partido": "PH",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -101749,7 +102365,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 19,
+      "si": 18,
       "no": 11,
       "abstencion": 1,
       "otros": 5
@@ -101882,6 +102498,13 @@
      },
      {
       "partido": "PH",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -103100,7 +103723,7 @@
       "si": 21,
       "no": 0,
       "abstencion": 0,
-      "otros": 5
+      "otros": 4
      },
      {
       "partido": "FA",
@@ -103213,6 +103836,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -103416,7 +104046,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 255 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 256 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -103434,7 +104064,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 962,
+   "dias": 963,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -103622,7 +104252,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 239 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 240 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -103640,7 +104270,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 958,
+   "dias": 959,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -104797,7 +105427,7 @@
      },
      {
       "partido": "IND",
-      "si": 25,
+      "si": 24,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -104909,6 +105539,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -105715,7 +106352,7 @@
      },
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 10,
       "abstencion": 0,
       "otros": 0
@@ -105831,6 +106468,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -105869,7 +106513,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 86 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 87 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -105888,7 +106532,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 183,
+   "dias": 184,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -108377,7 +109021,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 33,
+      "si": 32,
       "no": 0,
       "abstencion": 1,
       "otros": 0
@@ -108496,6 +109140,13 @@
      },
      {
       "partido": "PPD",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -109170,7 +109821,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 34,
+      "si": 33,
       "no": 0,
       "abstencion": 1,
       "otros": 0
@@ -109289,6 +109940,13 @@
      },
      {
       "partido": "PPD",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -110098,7 +110756,7 @@
       "si": 19,
       "no": 0,
       "abstencion": 3,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -110211,6 +110869,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -111016,7 +111681,7 @@
       "si": 16,
       "no": 6,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -111129,6 +111794,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -111934,7 +112606,7 @@
       "si": 16,
       "no": 6,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -112047,6 +112719,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -112852,7 +113531,7 @@
       "si": 15,
       "no": 7,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -112965,6 +113644,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -113770,7 +114456,7 @@
       "si": 22,
       "no": 0,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -113883,6 +114569,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -114688,7 +115381,7 @@
       "si": 10,
       "no": 9,
       "abstencion": 3,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -114801,6 +115494,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -115606,7 +116306,7 @@
       "si": 16,
       "no": 6,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -115719,6 +116419,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -116524,7 +117231,7 @@
       "si": 16,
       "no": 6,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -116637,6 +117344,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -117442,7 +118156,7 @@
       "si": 22,
       "no": 2,
       "abstencion": 0,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -117555,6 +118269,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -118766,7 +119487,7 @@
      },
      {
       "partido": "IND",
-      "si": 24,
+      "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 1
@@ -118878,6 +119599,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -119684,7 +120412,7 @@
      },
      {
       "partido": "IND",
-      "si": 7,
+      "si": 6,
       "no": 10,
       "abstencion": 7,
       "otros": 1
@@ -119796,6 +120524,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -120604,7 +121339,7 @@
       "partido": "IND",
       "si": 6,
       "no": 9,
-      "abstencion": 9,
+      "abstencion": 8,
       "otros": 1
      },
      {
@@ -120717,6 +121452,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -121520,7 +122262,7 @@
      },
      {
       "partido": "IND",
-      "si": 24,
+      "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 1
@@ -121632,6 +122374,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -122438,7 +123187,7 @@
      },
      {
       "partido": "IND",
-      "si": 11,
+      "si": 10,
       "no": 3,
       "abstencion": 10,
       "otros": 1
@@ -122550,6 +123299,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -123358,7 +124114,7 @@
       "partido": "IND",
       "si": 9,
       "no": 3,
-      "abstencion": 12,
+      "abstencion": 11,
       "otros": 1
      },
      {
@@ -123471,6 +124227,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -124274,7 +125037,7 @@
      },
      {
       "partido": "IND",
-      "si": 24,
+      "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 1
@@ -124386,6 +125149,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -125194,7 +125964,7 @@
       "partido": "IND",
       "si": 8,
       "no": 6,
-      "abstencion": 10,
+      "abstencion": 9,
       "otros": 1
      },
      {
@@ -125307,6 +126077,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -126112,7 +126889,7 @@
       "partido": "IND",
       "si": 10,
       "no": 4,
-      "abstencion": 10,
+      "abstencion": 9,
       "otros": 1
      },
      {
@@ -126226,6 +127003,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    }
@@ -126264,7 +127048,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 86 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 87 días."
    }
   ],
   "n_alertas": 2,
@@ -126279,7 +127063,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 170,
+   "dias": 171,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -127352,7 +128136,7 @@
       "si": 23,
       "no": 0,
       "abstencion": 0,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -127465,6 +128249,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -127498,7 +128289,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-09 (en 6 días)."
+    "detalle": "Simple vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -127517,7 +128308,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 933,
+   "dias": 934,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -127704,7 +128495,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 255 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 256 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -127722,7 +128513,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 923,
+   "dias": 924,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -128849,7 +129640,7 @@
      },
      {
       "partido": "IND",
-      "si": 22,
+      "si": 21,
       "no": 0,
       "abstencion": 0,
       "otros": 3
@@ -128965,6 +129756,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -129003,7 +129801,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 135 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 136 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -129022,7 +129820,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 260,
+   "dias": 261,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -130166,7 +130964,7 @@
      },
      {
       "partido": "IND",
-      "si": 26,
+      "si": 25,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -130278,6 +131076,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -131084,7 +131889,7 @@
      },
      {
       "partido": "IND",
-      "si": 9,
+      "si": 8,
       "no": 17,
       "abstencion": 0,
       "otros": 0
@@ -131196,6 +132001,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -132004,7 +132816,7 @@
       "partido": "IND",
       "si": 13,
       "no": 12,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 0
      },
      {
@@ -132118,6 +132930,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    }
@@ -132156,7 +132975,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 59 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -132175,7 +132994,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 58,
+   "dias": 59,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -133767,7 +134586,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 36,
+      "si": 35,
       "no": 0,
       "abstencion": 0,
       "otros": 5
@@ -133890,6 +134709,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -133941,7 +134767,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 625,
+   "dias": 626,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -135963,7 +136789,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 29,
+      "si": 28,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -136065,6 +136891,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -136113,7 +136946,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 786,
+   "dias": 787,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -137288,7 +138121,7 @@
       "si": 21,
       "no": 3,
       "abstencion": 1,
-      "otros": 11
+      "otros": 10
      },
      {
       "partido": "FA",
@@ -137422,6 +138255,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -138219,7 +139059,7 @@
       "partido": "IND",
       "si": 22,
       "no": 1,
-      "abstencion": 3,
+      "abstencion": 2,
       "otros": 10
      },
      {
@@ -138354,6 +139194,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    }
@@ -138388,7 +139235,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-10 (en 7 días)."
+    "detalle": "Simple vence el 2026-12-10 (en 6 días)."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -138408,7 +139255,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 330,
+   "dias": 331,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -139575,7 +140422,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 33,
+      "si": 32,
       "no": 0,
       "abstencion": 0,
       "otros": 9
@@ -139694,6 +140541,13 @@
      },
      {
       "partido": "PH",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -140493,7 +141347,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 23,
+      "si": 22,
       "no": 8,
       "abstencion": 1,
       "otros": 10
@@ -140616,6 +141470,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -140650,7 +141511,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -140671,7 +141532,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 597,
+   "dias": 598,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -141723,7 +142584,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 32,
+      "si": 31,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -141832,6 +142693,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -141882,7 +142750,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 597,
+   "dias": 598,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -143211,7 +144079,7 @@
       "si": 23,
       "no": 0,
       "abstencion": 0,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -143324,6 +144192,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -144129,7 +145004,7 @@
       "si": 20,
       "no": 0,
       "abstencion": 3,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -144242,6 +145117,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -145047,7 +145929,7 @@
       "si": 20,
       "no": 0,
       "abstencion": 3,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -145160,6 +146042,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -145194,7 +146083,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -145219,7 +146108,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 233,
+   "dias": 234,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -146384,7 +147273,7 @@
      },
      {
       "partido": "IND",
-      "si": 25,
+      "si": 24,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -146500,6 +147389,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -146548,7 +147444,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 225,
+   "dias": 226,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -148474,7 +149370,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 29,
+      "si": 28,
       "no": 0,
       "abstencion": 0,
       "otros": 7
@@ -148611,6 +149507,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -149413,7 +150316,7 @@
      },
      {
       "partido": "IND",
-      "si": 25,
+      "si": 24,
       "no": 0,
       "abstencion": 0,
       "otros": 0
@@ -149525,6 +150428,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -150522,7 +151432,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -150541,7 +151451,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 359,
+   "dias": 360,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -150770,7 +151680,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 184 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 185 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -150788,7 +151698,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 633,
+   "dias": 634,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -153069,7 +153979,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 9,
       "abstencion": 4,
       "otros": 0
@@ -153181,6 +154091,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -153987,7 +154904,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 9,
       "abstencion": 4,
       "otros": 0
@@ -154103,6 +155020,13 @@
       "no": 1,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -154141,7 +155065,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 107 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 108 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -154164,7 +155088,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 253,
+   "dias": 254,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -154705,7 +155629,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 233,
+   "dias": 234,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -157042,18 +157966,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 26,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 1
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 25,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -157162,6 +158086,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -157960,18 +158891,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -158080,6 +159011,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -158878,18 +159816,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 19,
-      "no": 8,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 19,
+      "no": 7,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -158998,6 +159936,13 @@
      },
      {
       "partido": "PR",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -159796,18 +160741,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 17,
-      "no": 10,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 17,
+      "no": 9,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -159918,6 +160863,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -160714,18 +161666,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -160834,6 +161786,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -161632,18 +162591,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -161752,6 +162711,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -162550,18 +163516,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -162670,6 +163636,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -163468,18 +164441,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -163588,6 +164561,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -164386,18 +165366,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 16,
-      "no": 9,
-      "abstencion": 2,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 0,
       "no": 23,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 15,
+      "no": 9,
+      "abstencion": 2,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -164506,6 +165486,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -165304,18 +166291,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 26,
-      "no": 1,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 25,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -165424,6 +166411,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -166222,18 +167216,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 13,
-      "no": 9,
-      "abstencion": 3,
-      "otros": 2
-     },
-     {
       "partido": "PREP",
       "si": 0,
       "no": 23,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 12,
+      "no": 9,
+      "abstencion": 3,
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -166342,6 +167336,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -167140,18 +168141,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 15,
-      "no": 9,
-      "abstencion": 3,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 0,
       "no": 23,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 14,
+      "no": 9,
+      "abstencion": 3,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -167260,6 +168261,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -168058,18 +169066,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 15,
-      "no": 11,
-      "abstencion": 1,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 0,
       "no": 23,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 14,
+      "no": 11,
+      "abstencion": 1,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -168178,6 +169186,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -168976,18 +169991,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 17,
-      "no": 9,
-      "abstencion": 1,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 0,
       "no": 23,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 16,
+      "no": 9,
+      "abstencion": 1,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -169096,6 +170111,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -169894,18 +170916,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -170014,6 +171036,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -170812,18 +171841,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -170932,6 +171961,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -171730,18 +172766,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 15,
-      "no": 9,
-      "abstencion": 3,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 0,
       "no": 23,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 14,
+      "no": 9,
+      "abstencion": 3,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -171850,6 +172886,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -172648,18 +173691,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -172768,6 +173811,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -173566,18 +174616,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -173686,6 +174736,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -174484,18 +175541,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 12,
-      "no": 14,
-      "abstencion": 1,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 4
+     },
+     {
+      "partido": "IND",
+      "si": 12,
+      "no": 13,
+      "abstencion": 1,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -174604,6 +175661,13 @@
      },
      {
       "partido": "PR",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -176012,7 +177076,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 29,
+      "si": 28,
       "no": 0,
       "abstencion": 0,
       "otros": 7
@@ -176145,6 +177209,13 @@
      },
      {
       "partido": "PH",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -176945,7 +178016,7 @@
      {
       "partido": "IND",
       "si": 12,
-      "no": 16,
+      "no": 15,
       "abstencion": 1,
       "otros": 7
      },
@@ -177077,6 +178148,13 @@
      },
      {
       "partido": "PH",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -177876,7 +178954,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 29,
+      "si": 28,
       "no": 0,
       "abstencion": 0,
       "otros": 7
@@ -178013,6 +179091,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -178047,7 +179132,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -178072,7 +179157,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 373,
+   "dias": 374,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -178303,7 +179388,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 227 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 228 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -178321,7 +179406,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 527,
+   "dias": 528,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -179528,7 +180613,7 @@
       "partido": "IND",
       "si": 11,
       "no": 6,
-      "abstencion": 6,
+      "abstencion": 5,
       "otros": 3
      },
      {
@@ -179641,6 +180726,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -180444,7 +181536,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 10,
       "abstencion": 1,
       "otros": 3
@@ -180556,6 +181648,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -181362,7 +182461,7 @@
      },
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 5,
       "abstencion": 3,
       "otros": 3
@@ -181478,6 +182577,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -181532,7 +182638,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 108,
+   "dias": 109,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -182992,7 +184098,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 26,
+      "si": 25,
       "no": 0,
       "abstencion": 0,
       "otros": 10
@@ -183129,6 +184235,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -183924,7 +185037,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 14,
+      "si": 13,
       "no": 11,
       "abstencion": 2,
       "otros": 9
@@ -184061,6 +185174,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -184856,7 +185976,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 20,
+      "si": 19,
       "no": 6,
       "abstencion": 1,
       "otros": 9
@@ -184993,6 +186113,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -185031,7 +186158,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 65 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 66 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -185054,7 +186181,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 268,
+   "dias": 269,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -186146,7 +187273,7 @@
      {
       "partido": "IND",
       "si": 12,
-      "no": 12,
+      "no": 11,
       "abstencion": 0,
       "otros": 1
      },
@@ -186257,6 +187384,13 @@
      },
      {
       "partido": "PR",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 0,
       "no": 1,
       "abstencion": 0,
@@ -187871,7 +189005,7 @@
     "por_partido": [
      {
       "partido": "IND",
-      "si": 29,
+      "si": 28,
       "no": 0,
       "abstencion": 0,
       "otros": 7
@@ -188008,6 +189142,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -188057,7 +189198,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 324,
+   "dias": 325,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -188312,7 +189453,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 184 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 185 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -188330,7 +189471,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 499,
+   "dias": 500,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -189407,7 +190548,7 @@
      },
      {
       "partido": "IND",
-      "si": 22,
+      "si": 21,
       "no": 3,
       "abstencion": 0,
       "otros": 0
@@ -189519,6 +190660,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -190328,7 +191476,7 @@
       "si": 15,
       "no": 4,
       "abstencion": 2,
-      "otros": 5
+      "otros": 4
      },
      {
       "partido": "FA",
@@ -190441,6 +191589,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -191246,7 +192401,7 @@
       "si": 12,
       "no": 9,
       "abstencion": 0,
-      "otros": 5
+      "otros": 4
      },
      {
       "partido": "FA",
@@ -191359,6 +192514,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -192164,7 +193326,7 @@
       "si": 12,
       "no": 9,
       "abstencion": 0,
-      "otros": 5
+      "otros": 4
      },
      {
       "partido": "FA",
@@ -192277,6 +193439,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -193082,7 +194251,7 @@
       "si": 12,
       "no": 9,
       "abstencion": 0,
-      "otros": 5
+      "otros": 4
      },
      {
       "partido": "FA",
@@ -193195,6 +194364,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -193233,7 +194409,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 65 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 66 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -193252,7 +194428,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 85,
+   "dias": 86,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -193566,7 +194742,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 424,
+   "dias": 425,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -194642,7 +195818,7 @@
       "si": 18,
       "no": 0,
       "abstencion": 0,
-      "otros": 7
+      "otros": 6
      },
      {
       "partido": "FA",
@@ -194755,6 +195931,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -195560,7 +196743,7 @@
       "si": 10,
       "no": 7,
       "abstencion": 0,
-      "otros": 8
+      "otros": 7
      },
      {
       "partido": "FA",
@@ -195673,6 +196856,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -196478,7 +197668,7 @@
       "si": 17,
       "no": 0,
       "abstencion": 0,
-      "otros": 8
+      "otros": 7
      },
      {
       "partido": "FA",
@@ -196591,6 +197781,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -196634,7 +197831,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 107,
+   "dias": 108,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -197610,7 +198807,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -197630,7 +198827,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 344,
+   "dias": 345,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -198788,7 +199985,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 6,
+      "no": 5,
       "abstencion": 7,
       "otros": 9
      },
@@ -198924,6 +200121,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -199721,7 +200925,7 @@
       "partido": "IND",
       "si": 8,
       "no": 10,
-      "abstencion": 9,
+      "abstencion": 8,
       "otros": 9
      },
      {
@@ -199856,6 +201060,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
+      "otros": 0
      }
     ]
    },
@@ -200652,7 +201863,7 @@
      {
       "partido": "IND",
       "si": 16,
-      "no": 8,
+      "no": 7,
       "abstencion": 3,
       "otros": 9
      },
@@ -200788,6 +201999,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    },
@@ -201584,7 +202802,7 @@
      {
       "partido": "IND",
       "si": 9,
-      "no": 11,
+      "no": 10,
       "abstencion": 7,
       "otros": 9
      },
@@ -201720,6 +202938,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 1
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -203084,7 +204309,7 @@
       "partido": "IND",
       "si": 15,
       "no": 4,
-      "abstencion": 4,
+      "abstencion": 3,
       "otros": 2
      },
      {
@@ -203197,6 +204422,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -204001,7 +205233,7 @@
      {
       "partido": "IND",
       "si": 11,
-      "no": 7,
+      "no": 6,
       "abstencion": 5,
       "otros": 2
      },
@@ -204116,6 +205348,13 @@
       "no": 0,
       "abstencion": 1,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -204150,7 +205389,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-10 (en 7 días)."
+    "detalle": "Simple vence el 2026-12-10 (en 6 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -204174,7 +205413,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 204,
+   "dias": 205,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -205597,7 +206836,7 @@
      },
      {
       "partido": "IND",
-      "si": 20,
+      "si": 19,
       "no": 5,
       "abstencion": 0,
       "otros": 0
@@ -205709,6 +206948,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -206517,7 +207763,7 @@
       "partido": "IND",
       "si": 14,
       "no": 10,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 0
      },
      {
@@ -206630,6 +207876,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -207435,7 +208688,7 @@
       "partido": "IND",
       "si": 15,
       "no": 6,
-      "abstencion": 4,
+      "abstencion": 3,
       "otros": 0
      },
      {
@@ -207548,6 +208801,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -208351,7 +209611,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 11,
       "abstencion": 2,
       "otros": 0
@@ -208463,6 +209723,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -209271,7 +210538,7 @@
       "partido": "IND",
       "si": 12,
       "no": 7,
-      "abstencion": 6,
+      "abstencion": 5,
       "otros": 0
      },
      {
@@ -209384,6 +210651,13 @@
       "si": 0,
       "no": 1,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -210188,7 +211462,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -210301,6 +211575,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -211106,7 +212387,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -211219,6 +212500,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -212024,7 +213312,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -212137,6 +213425,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -212942,7 +214237,7 @@
      {
       "partido": "IND",
       "si": 7,
-      "no": 12,
+      "no": 11,
       "abstencion": 6,
       "otros": 0
      },
@@ -213056,6 +214351,13 @@
       "si": 0,
       "no": 0,
       "abstencion": 1,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
       "otros": 0
      }
     ]
@@ -213860,7 +215162,7 @@
      {
       "partido": "IND",
       "si": 9,
-      "no": 11,
+      "no": 10,
       "abstencion": 5,
       "otros": 0
      },
@@ -213973,6 +215275,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -214778,7 +216087,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -214891,6 +216200,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -215696,7 +217012,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -215809,6 +217125,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -216614,7 +217937,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 10,
+      "no": 9,
       "abstencion": 1,
       "otros": 0
      },
@@ -216727,6 +218050,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -217531,7 +218861,7 @@
      },
      {
       "partido": "IND",
-      "si": 13,
+      "si": 12,
       "no": 12,
       "abstencion": 0,
       "otros": 0
@@ -217646,6 +218976,13 @@
       "si": 0,
       "no": 0,
       "abstencion": 1,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
       "otros": 0
      }
     ]
@@ -218450,7 +219787,7 @@
      {
       "partido": "IND",
       "si": 13,
-      "no": 12,
+      "no": 11,
       "abstencion": 0,
       "otros": 0
      },
@@ -218563,6 +219900,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -219367,7 +220711,7 @@
      },
      {
       "partido": "IND",
-      "si": 13,
+      "si": 12,
       "no": 8,
       "abstencion": 4,
       "otros": 0
@@ -219479,6 +220823,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -220286,7 +221637,7 @@
      {
       "partido": "IND",
       "si": 13,
-      "no": 12,
+      "no": 11,
       "abstencion": 0,
       "otros": 0
      },
@@ -220399,6 +221750,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -221204,7 +222562,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -221317,6 +222675,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -222122,7 +223487,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -222235,6 +223600,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -223040,7 +224412,7 @@
      {
       "partido": "IND",
       "si": 13,
-      "no": 12,
+      "no": 11,
       "abstencion": 0,
       "otros": 0
      },
@@ -223153,6 +224525,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -223957,7 +225336,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 13,
       "abstencion": 0,
       "otros": 0
@@ -224071,6 +225450,13 @@
       "partido": "PR",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -224876,7 +226262,7 @@
      {
       "partido": "IND",
       "si": 13,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 1
      },
@@ -224989,6 +226375,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -225793,7 +227186,7 @@
      },
      {
       "partido": "IND",
-      "si": 13,
+      "si": 12,
       "no": 11,
       "abstencion": 1,
       "otros": 0
@@ -225908,6 +227301,13 @@
       "si": 0,
       "no": 0,
       "abstencion": 1,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
       "otros": 0
      }
     ]
@@ -226711,7 +228111,7 @@
      },
      {
       "partido": "IND",
-      "si": 15,
+      "si": 14,
       "no": 10,
       "abstencion": 0,
       "otros": 0
@@ -226823,6 +228223,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -227630,7 +229037,7 @@
      {
       "partido": "IND",
       "si": 14,
-      "no": 11,
+      "no": 10,
       "abstencion": 0,
       "otros": 0
      },
@@ -227743,6 +229150,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -228548,7 +229962,7 @@
      {
       "partido": "IND",
       "si": 13,
-      "no": 12,
+      "no": 11,
       "abstencion": 0,
       "otros": 0
      },
@@ -228661,6 +230075,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -229465,7 +230886,7 @@
      },
      {
       "partido": "IND",
-      "si": 11,
+      "si": 10,
       "no": 14,
       "abstencion": 0,
       "otros": 0
@@ -229579,6 +231000,13 @@
       "partido": "PR",
       "si": 0,
       "no": 1,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
       "abstencion": 0,
       "otros": 0
      }
@@ -230385,7 +231813,7 @@
       "partido": "IND",
       "si": 14,
       "no": 10,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 0
      },
      {
@@ -230498,6 +231926,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -231302,7 +232737,7 @@
      {
       "partido": "IND",
       "si": 12,
-      "no": 12,
+      "no": 11,
       "abstencion": 0,
       "otros": 1
      },
@@ -231415,6 +232850,13 @@
       "partido": "PR",
       "si": 1,
       "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
       "abstencion": 0,
       "otros": 0
      }
@@ -232221,7 +233663,7 @@
       "partido": "IND",
       "si": 20,
       "no": 3,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 1
      },
      {
@@ -232334,6 +233776,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -233139,7 +234588,7 @@
       "partido": "IND",
       "si": 12,
       "no": 11,
-      "abstencion": 1,
+      "abstencion": 0,
       "otros": 1
      },
      {
@@ -233252,6 +234701,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -233769,7 +235225,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 204,
+   "dias": 205,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -234890,7 +236346,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 64,
+   "dias": 65,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -236135,7 +237591,7 @@
      {
       "partido": "IND",
       "si": 16,
-      "no": 7,
+      "no": 6,
       "abstencion": 1,
       "otros": 1
      },
@@ -236250,6 +237706,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -236304,7 +237767,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 162,
+   "dias": 163,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -237684,7 +239147,7 @@
       "si": 23,
       "no": 0,
       "abstencion": 0,
-      "otros": 2
+      "otros": 1
      },
      {
       "partido": "FA",
@@ -237797,6 +239260,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -238979,18 +240449,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 27,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 0
-     },
-     {
       "partido": "PREP",
       "si": 25,
       "no": 0,
       "abstencion": 0,
       "otros": 2
+     },
+     {
+      "partido": "IND",
+      "si": 26,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      },
      {
       "partido": "FA",
@@ -239103,6 +240573,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -239141,7 +240618,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 36 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 37 días."
    }
   ],
   "n_alertas": 2,
@@ -239156,7 +240633,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 36,
+   "dias": 37,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -239666,7 +241143,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 211,
+   "dias": 212,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -241019,7 +242496,7 @@
      },
      {
       "partido": "IND",
-      "si": 24,
+      "si": 23,
       "no": 0,
       "abstencion": 0,
       "otros": 1
@@ -241131,6 +242608,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -242407,7 +243891,7 @@
      },
      {
       "partido": "IND",
-      "si": 20,
+      "si": 19,
       "no": 4,
       "abstencion": 0,
       "otros": 1
@@ -242519,6 +244003,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -243325,7 +244816,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 10,
       "abstencion": 2,
       "otros": 1
@@ -243437,6 +244928,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -244243,7 +245741,7 @@
      },
      {
       "partido": "IND",
-      "si": 19,
+      "si": 18,
       "no": 3,
       "abstencion": 2,
       "otros": 1
@@ -244359,6 +245857,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -244393,7 +245898,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    }
   ],
   "n_alertas": 1,
@@ -244410,7 +245915,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 121,
+   "dias": 122,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -245641,18 +247146,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 23,
-      "no": 0,
-      "abstencion": 0,
-      "otros": 4
-     },
-     {
       "partido": "PREP",
       "si": 27,
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "IND",
+      "si": 22,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 4
      },
      {
       "partido": "FA",
@@ -245765,6 +247270,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -245799,7 +247311,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-09 (en 6 días)."
+    "detalle": "Suma vence el 2026-12-09 (en 5 días)."
    }
   ],
   "n_alertas": 1,
@@ -245816,7 +247328,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 23,
+   "dias": 24,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -247094,7 +248606,7 @@
       "partido": "IND",
       "si": 14,
       "no": 4,
-      "abstencion": 6,
+      "abstencion": 5,
       "otros": 2
      },
      {
@@ -247207,6 +248719,13 @@
       "si": 1,
       "no": 0,
       "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 1,
       "otros": 0
      }
     ]
@@ -247691,7 +249210,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 59 días."
    }
   ],
   "n_alertas": 2,
@@ -247706,7 +249225,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 58,
+   "dias": 59,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -248016,7 +249535,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 36 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 37 días."
    }
   ],
   "n_alertas": 2,
@@ -248031,7 +249550,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 181,
+   "dias": 182,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -248485,7 +250004,7 @@
   "alertas": [
    {
     "tipo": "Urgencia por vencer",
-    "detalle": "Suma vence el 2026-12-10 (en 7 días)."
+    "detalle": "Suma vence el 2026-12-10 (en 6 días)."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -248506,7 +250025,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 174,
+   "dias": 175,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -248758,7 +250277,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 36 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 37 días."
    }
   ],
   "n_alertas": 2,
@@ -248773,7 +250292,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 177,
+   "dias": 178,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -249236,7 +250755,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 167,
+   "dias": 168,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -249645,7 +251164,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 36 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 37 días."
    }
   ],
   "n_alertas": 2,
@@ -249660,7 +251179,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 36,
+   "dias": 37,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -250138,7 +251657,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 86 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 87 días."
    }
   ],
   "n_alertas": 2,
@@ -250152,7 +251671,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 162,
+   "dias": 163,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -251223,7 +252742,7 @@
      },
      {
       "partido": "IND",
-      "si": 19,
+      "si": 18,
       "no": 0,
       "abstencion": 0,
       "otros": 6
@@ -251339,6 +252858,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -251382,7 +252908,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 106,
+   "dias": 107,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -251612,7 +253138,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "n_alertas": 2,
@@ -251626,7 +253152,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 161,
+   "dias": 162,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -251910,7 +253436,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "n_alertas": 2,
@@ -251924,7 +253450,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 158,
+   "dias": 159,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -252262,7 +253788,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 122,
+   "dias": 123,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -253751,7 +255277,7 @@
      },
      {
       "partido": "IND",
-      "si": 21,
+      "si": 20,
       "no": 0,
       "abstencion": 0,
       "otros": 4
@@ -253863,6 +255389,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -254669,7 +256202,7 @@
      },
      {
       "partido": "IND",
-      "si": 21,
+      "si": 20,
       "no": 0,
       "abstencion": 0,
       "otros": 4
@@ -254781,6 +256314,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -255587,7 +257127,7 @@
      },
      {
       "partido": "IND",
-      "si": 19,
+      "si": 18,
       "no": 2,
       "abstencion": 0,
       "otros": 4
@@ -255699,6 +257239,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -256505,7 +258052,7 @@
      },
      {
       "partido": "IND",
-      "si": 12,
+      "si": 11,
       "no": 8,
       "abstencion": 1,
       "otros": 4
@@ -256620,6 +258167,13 @@
       "si": 0,
       "no": 0,
       "abstencion": 1,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
       "otros": 0
      }
     ]
@@ -257415,18 +258969,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 20,
-      "no": 1,
-      "abstencion": 2,
-      "otros": 4
-     },
-     {
       "partido": "PREP",
       "si": 25,
       "no": 0,
       "abstencion": 0,
       "otros": 2
+     },
+     {
+      "partido": "IND",
+      "si": 20,
+      "no": 1,
+      "abstencion": 2,
+      "otros": 3
      },
      {
       "partido": "FA",
@@ -257539,6 +259093,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -258333,18 +259894,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 20,
-      "no": 1,
-      "abstencion": 2,
-      "otros": 4
-     },
-     {
       "partido": "PREP",
       "si": 25,
       "no": 0,
       "abstencion": 0,
       "otros": 2
+     },
+     {
+      "partido": "IND",
+      "si": 20,
+      "no": 1,
+      "abstencion": 2,
+      "otros": 3
      },
      {
       "partido": "FA",
@@ -258457,6 +260018,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -258738,7 +260306,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 121,
+   "dias": 122,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -259042,7 +260610,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 120,
+   "dias": 121,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -259350,7 +260918,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 120,
+   "dias": 121,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -260538,7 +262106,7 @@
      {
       "partido": "IND",
       "si": 12,
-      "no": 9,
+      "no": 8,
       "abstencion": 1,
       "otros": 4
      },
@@ -260652,6 +262220,13 @@
       "si": 0,
       "no": 0,
       "abstencion": 1,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 1,
+      "abstencion": 0,
       "otros": 0
      }
     ]
@@ -261455,7 +263030,7 @@
      },
      {
       "partido": "IND",
-      "si": 14,
+      "si": 13,
       "no": 9,
       "abstencion": 0,
       "otros": 3
@@ -261567,6 +263142,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
@@ -262373,7 +263955,7 @@
      },
      {
       "partido": "IND",
-      "si": 13,
+      "si": 12,
       "no": 9,
       "abstencion": 1,
       "otros": 3
@@ -262489,6 +264071,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
      }
     ]
    }
@@ -262543,7 +264132,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 71,
+   "dias": 72,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -264141,7 +265730,7 @@
       "si": 22,
       "no": 0,
       "abstencion": 1,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -264254,6 +265843,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    },
@@ -265059,7 +266655,7 @@
       "si": 21,
       "no": 0,
       "abstencion": 2,
-      "otros": 3
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -265172,6 +266768,13 @@
       "no": 0,
       "abstencion": 0,
       "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
+      "si": 0,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 1
      }
     ]
    }
@@ -265222,7 +266825,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 72,
+   "dias": 73,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -265619,7 +267222,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 23,
+   "dias": 24,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -266101,7 +267704,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 94,
+   "dias": 95,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -266321,7 +267924,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 101,
+   "dias": 102,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -267688,18 +269291,18 @@
     ],
     "por_partido": [
      {
-      "partido": "IND",
-      "si": 23,
-      "no": 2,
-      "abstencion": 0,
-      "otros": 2
-     },
-     {
       "partido": "PREP",
       "si": 24,
       "no": 0,
       "abstencion": 0,
       "otros": 3
+     },
+     {
+      "partido": "IND",
+      "si": 22,
+      "no": 2,
+      "abstencion": 0,
+      "otros": 2
      },
      {
       "partido": "FA",
@@ -267808,6 +269411,13 @@
      },
      {
       "partido": "PR",
+      "si": 1,
+      "no": 0,
+      "abstencion": 0,
+      "otros": 0
+     },
+     {
+      "partido": "Sin información de partido",
       "si": 1,
       "no": 0,
       "abstencion": 0,
