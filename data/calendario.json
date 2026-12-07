@@ -1,65 +1,6 @@
 {
  "semanas": [
   {
-   "desde": "2026-10-05",
-   "hasta": "2026-10-11",
-   "pasada": true,
-   "actual": false,
-   "camara_sala": 4,
-   "camara_dias": [
-    "2026-10-05",
-    "2026-10-06",
-    "2026-10-07"
-   ],
-   "senado_sala": 4,
-   "senado_dias": [
-    "2026-10-06",
-    "2026-10-07"
-   ],
-   "senado_comisiones": 0,
-   "senado_comisiones_seguidos": 0,
-   "camara_comisiones": 0,
-   "camara_comisiones_seguidos": 0,
-   "feriados": [],
-   "urgencias_vencen": [
-    {
-     "boletin": "15258-25",
-     "urgencia": "Simple",
-     "vence": "2026-10-08"
-    },
-    {
-     "boletin": "15295-07",
-     "urgencia": "Discusión inmediata",
-     "vence": "2026-10-11"
-    },
-    {
-     "boletin": "16808-25",
-     "urgencia": "Simple",
-     "vence": "2026-10-08"
-    },
-    {
-     "boletin": "16857-07",
-     "urgencia": "Simple",
-     "vence": "2026-10-08"
-    },
-    {
-     "boletin": "16948-07",
-     "urgencia": "Suma",
-     "vence": "2026-10-06"
-    },
-    {
-     "boletin": "18315-07",
-     "urgencia": "Suma",
-     "vence": "2026-10-06"
-    },
-    {
-     "boletin": "18420-25",
-     "urgencia": "Simple",
-     "vence": "2026-10-08"
-    }
-   ]
-  },
-  {
    "desde": "2026-10-12",
    "hasta": "2026-10-18",
    "pasada": true,
@@ -282,8 +223,8 @@
   {
    "desde": "2026-11-30",
    "hasta": "2026-12-06",
-   "pasada": false,
-   "actual": true,
+   "pasada": true,
+   "actual": false,
    "camara_sala": 3,
    "camara_dias": [
     "2026-11-30",
@@ -295,8 +236,8 @@
     "2026-12-01",
     "2026-12-02"
    ],
-   "senado_comisiones": 24,
-   "senado_comisiones_seguidos": 5,
+   "senado_comisiones": 0,
+   "senado_comisiones_seguidos": 0,
    "camara_comisiones": 0,
    "camara_comisiones_seguidos": 0,
    "feriados": [],
@@ -347,7 +288,7 @@
    "desde": "2026-12-07",
    "hasta": "2026-12-13",
    "pasada": false,
-   "actual": false,
+   "actual": true,
    "camara_sala": 0,
    "camara_dias": [],
    "senado_sala": 0,
@@ -441,9 +382,11 @@
    "hasta": "2026-12-20",
    "pasada": false,
    "actual": false,
-   "camara_sala": 1,
+   "camara_sala": 4,
    "camara_dias": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
    ],
    "senado_sala": 0,
    "senado_dias": [],
@@ -548,6 +491,22 @@
      "fuente": "api.boostr.cl"
     }
    ],
+   "urgencias_vencen": []
+  },
+  {
+   "desde": "2027-01-04",
+   "hasta": "2027-01-10",
+   "pasada": false,
+   "actual": false,
+   "camara_sala": 0,
+   "camara_dias": [],
+   "senado_sala": 0,
+   "senado_dias": [],
+   "senado_comisiones": 0,
+   "senado_comisiones_seguidos": 0,
+   "camara_comisiones": 0,
+   "camara_comisiones_seguidos": 0,
+   "feriados": [],
    "urgencias_vencen": []
   }
  ],
@@ -1336,6 +1295,21 @@
   },
   {
    "fecha": "2026-12-14",
+   "tipo": "Ordinaria",
+   "estado": "Citada"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "Ordinaria",
+   "estado": "Citada"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "Especial",
+   "estado": "Citada"
+  },
+  {
+   "fecha": "2026-12-16",
    "tipo": "Ordinaria",
    "estado": "Citada"
   }
