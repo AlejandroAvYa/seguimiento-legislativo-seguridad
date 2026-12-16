@@ -3789,6 +3789,54 @@
    "quorum": "Quórum Simple",
    "resultado": "Aprobado",
    "tipo": "Proyecto de Ley"
+  },
+  "91921": {
+   "id": "91921",
+   "fecha": "2026-12-15",
+   "hora": "13:14",
+   "descripcion": "Boletín N° 18378-18",
+   "boletines": [
+    "18378-18"
+   ],
+   "si": 108,
+   "no": 14,
+   "abstencion": 9,
+   "dispensados": 0,
+   "quorum": "Quórum Simple",
+   "resultado": "Aprobado",
+   "tipo": "Proyecto de Ley"
+  },
+  "91923": {
+   "id": "91923",
+   "fecha": "2026-12-15",
+   "hora": "13:15",
+   "descripcion": "Boletín N° 18378-18",
+   "boletines": [
+    "18378-18"
+   ],
+   "si": 124,
+   "no": 0,
+   "abstencion": 7,
+   "dispensados": 0,
+   "quorum": "Quórum Calificado",
+   "resultado": "Aprobado",
+   "tipo": "Proyecto de Ley"
+  },
+  "91924": {
+   "id": "91924",
+   "fecha": "2026-12-15",
+   "hora": "13:16",
+   "descripcion": "Boletín N° 18378-18",
+   "boletines": [
+    "18378-18"
+   ],
+   "si": 54,
+   "no": 63,
+   "abstencion": 13,
+   "dispensados": 0,
+   "quorum": "Quórum Simple",
+   "resultado": "Rechazado",
+   "tipo": "Proyecto de Ley"
   }
  },
  "detalles": {
@@ -181261,6 +181309,2337 @@
    {
     "diputado_id": "1264",
     "diputado": "Fernando Zamorano Peralta",
+    "seleccion": "Afirmativo"
+   }
+  ],
+  "91921": [
+   {
+    "diputado_id": "803",
+    "diputado": "RENÉ ALINCO BUSTOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "815",
+    "diputado": "SERGIO BOBADILLA MUÑOZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "843",
+    "diputado": "RENÉ MANUEL GARCÍA GARCÍA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "872",
+    "diputado": "JAIME MULET MARTÍNEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "915",
+    "diputado": "Germán Verdugo Soto",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "986",
+    "diputado": "MARCELA HERNANDO PÉREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1009",
+    "diputado": "JORGE ALESSANDRI VERGARA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1012",
+    "diputado": "BORIS BARRERA MORENO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1013",
+    "diputado": "ALEJANDRO BERNALES MALDONADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1015",
+    "diputado": "JORGE BRITO HASBÚN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1017",
+    "diputado": "ÁLVARO CARTER FERNÁNDEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1021",
+    "diputado": "ANDRÉS CELIS MONTT",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1025",
+    "diputado": "CATALINA DEL REAL MIHOVILOVIC",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1028",
+    "diputado": "EDUARDO DURÁN SALINAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1038",
+    "diputado": "MARCOS ILABACA CERDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1039",
+    "diputado": "PAMELA JILES MORENO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1044",
+    "diputado": "RAÚL LEIVA CARVAJAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1054",
+    "diputado": "FRANCESCA MUÑOZ GONZÁLEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1056",
+    "diputado": "EMILIA NUYADO ANCAPICHÚN",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1059",
+    "diputado": "XIMENA OSSANDÓN IRARRÁZABAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1060",
+    "diputado": "LUIS PARDO SÁINZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1061",
+    "diputado": "ANDREA PARRA SAUTEREL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1062",
+    "diputado": "JOANNA PÉREZ OLEA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1065",
+    "diputado": "GUILLERMO RAMÍREZ DIEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1073",
+    "diputado": "JUAN SANTANA CASTILLO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1074",
+    "diputado": "MARISELA SANTIBÁÑEZ NOVOA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1075",
+    "diputado": "DIEGO SCHALPER SEPÚLVEDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1077",
+    "diputado": "RAÚL SOTO MARDONES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1082",
+    "diputado": "CRISTÓBAL URRUTICOECHEA RÍOS",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1086",
+    "diputado": "GONZALO WINTER ETCHEBERRY",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1087",
+    "diputado": "GAEL YEOMANS ARAYA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1099",
+    "diputado": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1100",
+    "diputado": "CRISTIÁN ARAYA LERDO DE TEJADA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1102",
+    "diputado": "ROBERTO ARROYO MUÑOZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1104",
+    "diputado": "CHIARA BARCHIESI CHÁVEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1105",
+    "diputado": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1107",
+    "diputado": "MARIA FRANCISCA BELLO CAMPOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1108",
+    "diputado": "JUAN CARLOS BELTRAN SILVA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1110",
+    "diputado": "CARLOS BIANCHI CHELECH",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1114",
+    "diputado": "FELIX ELLIOT BUGUEÑO SOTELO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1116",
+    "diputado": "FELIPE CAMAÑO CÁRDENAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1117",
+    "diputado": "IRENE NATHALIE CASTILLO ROJAS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1119",
+    "diputado": "SARA CONCHA SMITH",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1122",
+    "diputado": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1127",
+    "diputado": "LORENA FRIES MONLEÓN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1128",
+    "diputado": "ANA MARÍA GAZMURI VIEIRA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1131",
+    "diputado": "MAURO GONZÁLEZ VILLARROEL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1132",
+    "diputado": "JORGE GUZMÁN ZEPEDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1133",
+    "diputado": "JUAN IRARRÁZAVAL ROSSEL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1140",
+    "diputado": "DANIEL LILAYU VIVANCO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1141",
+    "diputado": "LUIS MALLA VALENZUELA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1142",
+    "diputado": "DANIEL MANOUCHEHRI LOBOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1143",
+    "diputado": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1146",
+    "diputado": "JOSE CARLOS MEZA PEREIRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1148",
+    "diputado": "JAVIERA MORALES ALVARADO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1150",
+    "diputado": "BENJAMÍN MORENO BASCUR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1152",
+    "diputado": "GLORIA NAVEILLAN ARRIAGADA",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1153",
+    "diputado": "COCA ÑANCO VÁSQUEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1157",
+    "diputado": "MARLENE PÉREZ CARTES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1159",
+    "diputado": "LORENA PIZARRO SIERRA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1165",
+    "diputado": "AGUSTÍN ROMERO LEIVA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1166",
+    "diputado": "NATALIA ANGELICA ROMERO TALGUIA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1170",
+    "diputado": "LUIS SÁNCHEZ OSSA",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1171",
+    "diputado": "EMILIA SCHNEIDER VIDELA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1172",
+    "diputado": "STEPHAN SCHUBERT RUBIO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1173",
+    "diputado": "DANIELA SERRANO SALAZAR",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1174",
+    "diputado": "MARCO ANTONIO SULANTAY OLIVARES",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1175",
+    "diputado": "CRISTIÁN TAPIA RAMOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1176",
+    "diputado": "HOTUITI TEAO DRAGO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1177",
+    "diputado": "CAROLINA TELLO ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1178",
+    "diputado": "HÉCTOR ULLOA AGUILERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1180",
+    "diputado": "CONSUELO VELOSO ÁVILA",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1181",
+    "diputado": "NELSON VENEGAS SALAZAR",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1182",
+    "diputado": "SEBASTIÁN VIDELA CASTILLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1183",
+    "diputado": "FLOR WEISSE NOVOA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1184",
+    "diputado": "Roberto Celedón Fernández",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1186",
+    "diputado": "IGNACIO JAIME ACHURRA DIAZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1187",
+    "diputado": "CARLO ARQUEROS PIZARRO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1188",
+    "diputado": "MARCOS BARRAZA GOMEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1189",
+    "diputado": "JAIME BASSA MERCADO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1190",
+    "diputado": "ENRIQUE BASSALETTI RIESS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1191",
+    "diputado": "VALENTINA BECERRA PEÑA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1192",
+    "diputado": "LILIAN BETANCURT DELGADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1193",
+    "diputado": "PATRICIO BRIONES MOLLER",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1194",
+    "diputado": "DANIEL BUSTOS LEAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1195",
+    "diputado": "CARLOS CARVAJAL GALLARDO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1196",
+    "diputado": "PRISCILLA CASTILLO GERLI",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1197",
+    "diputado": "CARLOS CHANDÍA ALARCÓN",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1198",
+    "diputado": "PAZ CHARPENTIER RAJCEVICH",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1199",
+    "diputado": "JAIME COLOMA ÁLAMOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1200",
+    "diputado": "CRISTIAN CONTRERAS RADOVIC",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1201",
+    "diputado": "FLOR CONTRERAS VIVALLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1202",
+    "diputado": "EDUARDO CRETTON REBOLLEDO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1203",
+    "diputado": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1204",
+    "diputado": "FRANCISCO CRISÓSTOMO LLANOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1205",
+    "diputado": "CARLOS CUADRADO PRATS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1206",
+    "diputado": "CAROLINA CUCUMIDES CALDERÓN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1207",
+    "diputado": "VALENTINA CÁCERES MONSÁLVEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1208",
+    "diputado": "JORGE DÍAZ IBARRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1209",
+    "diputado": "MATÍAS FERNÁNDEZ HARTWIG",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1210",
+    "diputado": "GUSTAVO GATICA VILLARROEL",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1211",
+    "diputado": "SOFÍA GONZÁLEZ CORTÉS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1212",
+    "diputado": "ERICH GROHS MARÍN",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1213",
+    "diputado": "IRACÍ HASSLER JACOB",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1214",
+    "diputado": "CONSTANZA HUBE PORTUS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1215",
+    "diputado": "ALVARO ARTURO JOFRÉ CACERES",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1216",
+    "diputado": "STEPHANIE JÉLDREZ ORTIZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1217",
+    "diputado": "PIER KARLEZI HAZLEBY",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1218",
+    "diputado": "JOSÉ ANTONIO KAST ADRIASOLA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1219",
+    "diputado": "TOMÁS KAST SOMMERHOFF",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1220",
+    "diputado": "LEANDRO KUNSTMANN COLLADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1221",
+    "diputado": "BENJAMÍN LORCA INZUNZA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1222",
+    "diputado": "ANDREA MACÍAS PALMA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1223",
+    "diputado": "HANS ALBERTO MAROWSKI CUEVAS",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1224",
+    "diputado": "CRISTIAN MELLA ANDAUR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1225",
+    "diputado": "CRISTIAN MENCHACA PINOCHET",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1226",
+    "diputado": "JOSÉ MONTALVA FEUERHAKE",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1227",
+    "diputado": "CLAUDIA MORA VEGA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1228",
+    "diputado": "PAULINA MUÑOZ MINTE",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1229",
+    "diputado": "JAVIER MUÑOZ RIQUELME",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1230",
+    "diputado": "ALEX NAHUELQUIN NAHUELQUIN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1231",
+    "diputado": "XIMENA NARANJO PINTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1232",
+    "diputado": "CRISTIAN NEIRA MARTÍNEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1233",
+    "diputado": "RICARDO NEUMANN BERTÍN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1234",
+    "diputado": "MARIO OLAVARRÍA RODRÍGUEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1235",
+    "diputado": "JAVIER OLIVARES AVENDAÑO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1236",
+    "diputado": "PAULA OLMOS CONTRERAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1237",
+    "diputado": "FRANCISCO ORREGO GUTIÉRREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1238",
+    "diputado": "ÁLVARO ORTIZ VERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1239",
+    "diputado": "FABIÁN OSSANDÓN BRICEÑO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1240",
+    "diputado": "ZANDRA PARISI FERNÁNDEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1241",
+    "diputado": "PATRICIO PINILLA VALENCIA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1242",
+    "diputado": "RODRIGO RAMÍREZ PARRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1243",
+    "diputado": "TAMARA RAMÍREZ RAMÍREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1244",
+    "diputado": "CLAUDIA REYES LARENAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1245",
+    "diputado": "ALEJANDRO RIQUELME DUCCI",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1246",
+    "diputado": "JOSÉ ANTONIO RIVAS VILLALOBOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1247",
+    "diputado": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1248",
+    "diputado": "FELIPE ROSS CORREA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1249",
+    "diputado": "OMAR SABAT GUZMÁN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1250",
+    "diputado": "BERNARDO SALINAS MAYA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1251",
+    "diputado": "MACARENA SANTELICES CAÑAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1252",
+    "diputado": "CONSTANZA GABRIELA SCHONHAUT SOTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1253",
+    "diputado": "FERNANDO UGARTE TEJEDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1254",
+    "diputado": "IGNACIO URCULLÚ CLÈMENT-LUND",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1255",
+    "diputado": "EILEEN URQUETA ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1256",
+    "diputado": "TATIANA KARINA URRUTIA HERRERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1257",
+    "diputado": "ALEJANDRA VALDEBENITO TORRES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1258",
+    "diputado": "GUILLERMO VALDÉS CARMONA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1259",
+    "diputado": "JUAN MARCELO VALENZUELA HENRIQUEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1260",
+    "diputado": "CÉSAR VALENZUELA MAASS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1261",
+    "diputado": "DANIEL VALENZUELA SALAZAR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1262",
+    "diputado": "DIEGO VERGARA RODRÍGUEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1263",
+    "diputado": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1264",
+    "diputado": "FERNANDO ZAMORANO PERALTA",
+    "seleccion": "Afirmativo"
+   }
+  ],
+  "91923": [
+   {
+    "diputado_id": "803",
+    "diputado": "RENÉ ALINCO BUSTOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "815",
+    "diputado": "SERGIO BOBADILLA MUÑOZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "843",
+    "diputado": "RENÉ MANUEL GARCÍA GARCÍA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "872",
+    "diputado": "JAIME MULET MARTÍNEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "915",
+    "diputado": "Germán Verdugo Soto",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "986",
+    "diputado": "MARCELA HERNANDO PÉREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1009",
+    "diputado": "JORGE ALESSANDRI VERGARA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1012",
+    "diputado": "BORIS BARRERA MORENO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1013",
+    "diputado": "ALEJANDRO BERNALES MALDONADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1015",
+    "diputado": "JORGE BRITO HASBÚN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1017",
+    "diputado": "ÁLVARO CARTER FERNÁNDEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1021",
+    "diputado": "ANDRÉS CELIS MONTT",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1025",
+    "diputado": "CATALINA DEL REAL MIHOVILOVIC",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1028",
+    "diputado": "EDUARDO DURÁN SALINAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1038",
+    "diputado": "MARCOS ILABACA CERDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1039",
+    "diputado": "PAMELA JILES MORENO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1044",
+    "diputado": "RAÚL LEIVA CARVAJAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1054",
+    "diputado": "FRANCESCA MUÑOZ GONZÁLEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1056",
+    "diputado": "EMILIA NUYADO ANCAPICHÚN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1059",
+    "diputado": "XIMENA OSSANDÓN IRARRÁZABAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1060",
+    "diputado": "LUIS PARDO SÁINZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1061",
+    "diputado": "ANDREA PARRA SAUTEREL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1062",
+    "diputado": "JOANNA PÉREZ OLEA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1065",
+    "diputado": "GUILLERMO RAMÍREZ DIEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1073",
+    "diputado": "JUAN SANTANA CASTILLO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1074",
+    "diputado": "MARISELA SANTIBÁÑEZ NOVOA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1075",
+    "diputado": "DIEGO SCHALPER SEPÚLVEDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1077",
+    "diputado": "RAÚL SOTO MARDONES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1082",
+    "diputado": "CRISTÓBAL URRUTICOECHEA RÍOS",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1086",
+    "diputado": "GONZALO WINTER ETCHEBERRY",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1087",
+    "diputado": "GAEL YEOMANS ARAYA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1099",
+    "diputado": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1100",
+    "diputado": "CRISTIÁN ARAYA LERDO DE TEJADA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1102",
+    "diputado": "ROBERTO ARROYO MUÑOZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1104",
+    "diputado": "CHIARA BARCHIESI CHÁVEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1105",
+    "diputado": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1107",
+    "diputado": "MARIA FRANCISCA BELLO CAMPOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1108",
+    "diputado": "JUAN CARLOS BELTRAN SILVA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1110",
+    "diputado": "CARLOS BIANCHI CHELECH",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1114",
+    "diputado": "FELIX ELLIOT BUGUEÑO SOTELO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1116",
+    "diputado": "FELIPE CAMAÑO CÁRDENAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1117",
+    "diputado": "IRENE NATHALIE CASTILLO ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1119",
+    "diputado": "SARA CONCHA SMITH",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1122",
+    "diputado": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1127",
+    "diputado": "LORENA FRIES MONLEÓN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1128",
+    "diputado": "ANA MARÍA GAZMURI VIEIRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1131",
+    "diputado": "MAURO GONZÁLEZ VILLARROEL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1132",
+    "diputado": "JORGE GUZMÁN ZEPEDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1133",
+    "diputado": "JUAN IRARRÁZAVAL ROSSEL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1140",
+    "diputado": "DANIEL LILAYU VIVANCO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1141",
+    "diputado": "LUIS MALLA VALENZUELA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1142",
+    "diputado": "DANIEL MANOUCHEHRI LOBOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1143",
+    "diputado": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1146",
+    "diputado": "JOSE CARLOS MEZA PEREIRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1148",
+    "diputado": "JAVIERA MORALES ALVARADO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1150",
+    "diputado": "BENJAMÍN MORENO BASCUR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1152",
+    "diputado": "GLORIA NAVEILLAN ARRIAGADA",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1153",
+    "diputado": "COCA ÑANCO VÁSQUEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1157",
+    "diputado": "MARLENE PÉREZ CARTES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1159",
+    "diputado": "LORENA PIZARRO SIERRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1165",
+    "diputado": "AGUSTÍN ROMERO LEIVA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1166",
+    "diputado": "NATALIA ANGELICA ROMERO TALGUIA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1170",
+    "diputado": "LUIS SÁNCHEZ OSSA",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1171",
+    "diputado": "EMILIA SCHNEIDER VIDELA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1172",
+    "diputado": "STEPHAN SCHUBERT RUBIO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1173",
+    "diputado": "DANIELA SERRANO SALAZAR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1174",
+    "diputado": "MARCO ANTONIO SULANTAY OLIVARES",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1175",
+    "diputado": "CRISTIÁN TAPIA RAMOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1176",
+    "diputado": "HOTUITI TEAO DRAGO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1177",
+    "diputado": "CAROLINA TELLO ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1178",
+    "diputado": "HÉCTOR ULLOA AGUILERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1180",
+    "diputado": "CONSUELO VELOSO ÁVILA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1181",
+    "diputado": "NELSON VENEGAS SALAZAR",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1182",
+    "diputado": "SEBASTIÁN VIDELA CASTILLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1183",
+    "diputado": "FLOR WEISSE NOVOA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1184",
+    "diputado": "Roberto Celedón Fernández",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1186",
+    "diputado": "IGNACIO JAIME ACHURRA DIAZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1187",
+    "diputado": "CARLO ARQUEROS PIZARRO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1188",
+    "diputado": "MARCOS BARRAZA GOMEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1189",
+    "diputado": "JAIME BASSA MERCADO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1190",
+    "diputado": "ENRIQUE BASSALETTI RIESS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1191",
+    "diputado": "VALENTINA BECERRA PEÑA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1192",
+    "diputado": "LILIAN BETANCURT DELGADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1193",
+    "diputado": "PATRICIO BRIONES MOLLER",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1194",
+    "diputado": "DANIEL BUSTOS LEAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1195",
+    "diputado": "CARLOS CARVAJAL GALLARDO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1196",
+    "diputado": "PRISCILLA CASTILLO GERLI",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1197",
+    "diputado": "CARLOS CHANDÍA ALARCÓN",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1198",
+    "diputado": "PAZ CHARPENTIER RAJCEVICH",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1199",
+    "diputado": "JAIME COLOMA ÁLAMOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1200",
+    "diputado": "CRISTIAN CONTRERAS RADOVIC",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1201",
+    "diputado": "FLOR CONTRERAS VIVALLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1202",
+    "diputado": "EDUARDO CRETTON REBOLLEDO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1203",
+    "diputado": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1204",
+    "diputado": "FRANCISCO CRISÓSTOMO LLANOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1205",
+    "diputado": "CARLOS CUADRADO PRATS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1206",
+    "diputado": "CAROLINA CUCUMIDES CALDERÓN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1207",
+    "diputado": "VALENTINA CÁCERES MONSÁLVEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1208",
+    "diputado": "JORGE DÍAZ IBARRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1209",
+    "diputado": "MATÍAS FERNÁNDEZ HARTWIG",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1210",
+    "diputado": "GUSTAVO GATICA VILLARROEL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1211",
+    "diputado": "SOFÍA GONZÁLEZ CORTÉS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1212",
+    "diputado": "ERICH GROHS MARÍN",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1213",
+    "diputado": "IRACÍ HASSLER JACOB",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1214",
+    "diputado": "CONSTANZA HUBE PORTUS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1215",
+    "diputado": "ALVARO ARTURO JOFRÉ CACERES",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1216",
+    "diputado": "STEPHANIE JÉLDREZ ORTIZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1217",
+    "diputado": "PIER KARLEZI HAZLEBY",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1218",
+    "diputado": "JOSÉ ANTONIO KAST ADRIASOLA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1219",
+    "diputado": "TOMÁS KAST SOMMERHOFF",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1220",
+    "diputado": "LEANDRO KUNSTMANN COLLADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1221",
+    "diputado": "BENJAMÍN LORCA INZUNZA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1222",
+    "diputado": "ANDREA MACÍAS PALMA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1223",
+    "diputado": "HANS ALBERTO MAROWSKI CUEVAS",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1224",
+    "diputado": "CRISTIAN MELLA ANDAUR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1225",
+    "diputado": "CRISTIAN MENCHACA PINOCHET",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1226",
+    "diputado": "JOSÉ MONTALVA FEUERHAKE",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1227",
+    "diputado": "CLAUDIA MORA VEGA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1228",
+    "diputado": "PAULINA MUÑOZ MINTE",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1229",
+    "diputado": "JAVIER MUÑOZ RIQUELME",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1230",
+    "diputado": "ALEX NAHUELQUIN NAHUELQUIN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1231",
+    "diputado": "XIMENA NARANJO PINTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1232",
+    "diputado": "CRISTIAN NEIRA MARTÍNEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1233",
+    "diputado": "RICARDO NEUMANN BERTÍN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1234",
+    "diputado": "MARIO OLAVARRÍA RODRÍGUEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1235",
+    "diputado": "JAVIER OLIVARES AVENDAÑO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1236",
+    "diputado": "PAULA OLMOS CONTRERAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1237",
+    "diputado": "FRANCISCO ORREGO GUTIÉRREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1238",
+    "diputado": "ÁLVARO ORTIZ VERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1239",
+    "diputado": "FABIÁN OSSANDÓN BRICEÑO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1240",
+    "diputado": "ZANDRA PARISI FERNÁNDEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1241",
+    "diputado": "PATRICIO PINILLA VALENCIA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1242",
+    "diputado": "RODRIGO RAMÍREZ PARRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1243",
+    "diputado": "TAMARA RAMÍREZ RAMÍREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1244",
+    "diputado": "CLAUDIA REYES LARENAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1245",
+    "diputado": "ALEJANDRO RIQUELME DUCCI",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1246",
+    "diputado": "JOSÉ ANTONIO RIVAS VILLALOBOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1247",
+    "diputado": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1248",
+    "diputado": "FELIPE ROSS CORREA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1249",
+    "diputado": "OMAR SABAT GUZMÁN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1250",
+    "diputado": "BERNARDO SALINAS MAYA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1251",
+    "diputado": "MACARENA SANTELICES CAÑAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1252",
+    "diputado": "CONSTANZA GABRIELA SCHONHAUT SOTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1253",
+    "diputado": "FERNANDO UGARTE TEJEDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1254",
+    "diputado": "IGNACIO URCULLÚ CLÈMENT-LUND",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1255",
+    "diputado": "EILEEN URQUETA ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1256",
+    "diputado": "TATIANA KARINA URRUTIA HERRERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1257",
+    "diputado": "ALEJANDRA VALDEBENITO TORRES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1258",
+    "diputado": "GUILLERMO VALDÉS CARMONA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1259",
+    "diputado": "JUAN MARCELO VALENZUELA HENRIQUEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1260",
+    "diputado": "CÉSAR VALENZUELA MAASS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1261",
+    "diputado": "DANIEL VALENZUELA SALAZAR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1262",
+    "diputado": "DIEGO VERGARA RODRÍGUEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1263",
+    "diputado": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1264",
+    "diputado": "FERNANDO ZAMORANO PERALTA",
+    "seleccion": "Afirmativo"
+   }
+  ],
+  "91924": [
+   {
+    "diputado_id": "803",
+    "diputado": "RENÉ ALINCO BUSTOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "815",
+    "diputado": "SERGIO BOBADILLA MUÑOZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "843",
+    "diputado": "RENÉ MANUEL GARCÍA GARCÍA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "872",
+    "diputado": "JAIME MULET MARTÍNEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "915",
+    "diputado": "Germán Verdugo Soto",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "986",
+    "diputado": "MARCELA HERNANDO PÉREZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1009",
+    "diputado": "JORGE ALESSANDRI VERGARA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1012",
+    "diputado": "BORIS BARRERA MORENO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1013",
+    "diputado": "ALEJANDRO BERNALES MALDONADO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1015",
+    "diputado": "JORGE BRITO HASBÚN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1017",
+    "diputado": "ÁLVARO CARTER FERNÁNDEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1021",
+    "diputado": "ANDRÉS CELIS MONTT",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1025",
+    "diputado": "CATALINA DEL REAL MIHOVILOVIC",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1028",
+    "diputado": "EDUARDO DURÁN SALINAS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1038",
+    "diputado": "MARCOS ILABACA CERDA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1039",
+    "diputado": "PAMELA JILES MORENO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1044",
+    "diputado": "RAÚL LEIVA CARVAJAL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1054",
+    "diputado": "FRANCESCA MUÑOZ GONZÁLEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1056",
+    "diputado": "EMILIA NUYADO ANCAPICHÚN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1059",
+    "diputado": "XIMENA OSSANDÓN IRARRÁZABAL",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1060",
+    "diputado": "LUIS PARDO SÁINZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1061",
+    "diputado": "ANDREA PARRA SAUTEREL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1062",
+    "diputado": "JOANNA PÉREZ OLEA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1065",
+    "diputado": "GUILLERMO RAMÍREZ DIEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1073",
+    "diputado": "JUAN SANTANA CASTILLO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1074",
+    "diputado": "MARISELA SANTIBÁÑEZ NOVOA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1075",
+    "diputado": "DIEGO SCHALPER SEPÚLVEDA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1077",
+    "diputado": "RAÚL SOTO MARDONES",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1082",
+    "diputado": "CRISTÓBAL URRUTICOECHEA RÍOS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1086",
+    "diputado": "GONZALO WINTER ETCHEBERRY",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1087",
+    "diputado": "GAEL YEOMANS ARAYA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1099",
+    "diputado": "JAIME RAFAEL RICARDO ARAYA GUERRERO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1100",
+    "diputado": "CRISTIÁN ARAYA LERDO DE TEJADA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1102",
+    "diputado": "ROBERTO ARROYO MUÑOZ",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1104",
+    "diputado": "CHIARA BARCHIESI CHÁVEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1105",
+    "diputado": "HECTOR ALEJANDRO BARRÍA ÁNGULO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1107",
+    "diputado": "MARIA FRANCISCA BELLO CAMPOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1108",
+    "diputado": "JUAN CARLOS BELTRAN SILVA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1110",
+    "diputado": "CARLOS BIANCHI CHELECH",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1114",
+    "diputado": "FELIX ELLIOT BUGUEÑO SOTELO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1116",
+    "diputado": "FELIPE CAMAÑO CÁRDENAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1117",
+    "diputado": "IRENE NATHALIE CASTILLO ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1119",
+    "diputado": "SARA CONCHA SMITH",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1122",
+    "diputado": "LUIS ALBERTO CUELLO PEÑA Y LILLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1127",
+    "diputado": "LORENA FRIES MONLEÓN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1128",
+    "diputado": "ANA MARÍA GAZMURI VIEIRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1131",
+    "diputado": "MAURO GONZÁLEZ VILLARROEL",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1132",
+    "diputado": "JORGE GUZMÁN ZEPEDA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1133",
+    "diputado": "JUAN IRARRÁZAVAL ROSSEL",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1140",
+    "diputado": "DANIEL LILAYU VIVANCO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1141",
+    "diputado": "LUIS MALLA VALENZUELA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1142",
+    "diputado": "DANIEL MANOUCHEHRI LOBOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1143",
+    "diputado": "CRISTÓBAL MARTÍNEZ RAMÍREZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1146",
+    "diputado": "JOSE CARLOS MEZA PEREIRA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1148",
+    "diputado": "JAVIERA MORALES ALVARADO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1150",
+    "diputado": "BENJAMÍN MORENO BASCUR",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1152",
+    "diputado": "GLORIA NAVEILLAN ARRIAGADA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1153",
+    "diputado": "COCA ÑANCO VÁSQUEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1157",
+    "diputado": "MARLENE PÉREZ CARTES",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1159",
+    "diputado": "LORENA PIZARRO SIERRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1165",
+    "diputado": "AGUSTÍN ROMERO LEIVA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1166",
+    "diputado": "NATALIA ANGELICA ROMERO TALGUIA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1170",
+    "diputado": "LUIS SÁNCHEZ OSSA",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1171",
+    "diputado": "EMILIA SCHNEIDER VIDELA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1172",
+    "diputado": "STEPHAN SCHUBERT RUBIO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1173",
+    "diputado": "DANIELA SERRANO SALAZAR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1174",
+    "diputado": "MARCO ANTONIO SULANTAY OLIVARES",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1175",
+    "diputado": "CRISTIÁN TAPIA RAMOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1176",
+    "diputado": "HOTUITI TEAO DRAGO",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1177",
+    "diputado": "CAROLINA TELLO ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1178",
+    "diputado": "HÉCTOR ULLOA AGUILERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1180",
+    "diputado": "CONSUELO VELOSO ÁVILA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1181",
+    "diputado": "NELSON VENEGAS SALAZAR",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1182",
+    "diputado": "SEBASTIÁN VIDELA CASTILLO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1183",
+    "diputado": "FLOR WEISSE NOVOA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1184",
+    "diputado": "Roberto Celedón Fernández",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1186",
+    "diputado": "IGNACIO JAIME ACHURRA DIAZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1187",
+    "diputado": "CARLO ARQUEROS PIZARRO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1188",
+    "diputado": "MARCOS BARRAZA GOMEZ",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1189",
+    "diputado": "JAIME BASSA MERCADO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1190",
+    "diputado": "ENRIQUE BASSALETTI RIESS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1191",
+    "diputado": "VALENTINA BECERRA PEÑA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1192",
+    "diputado": "LILIAN BETANCURT DELGADO",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1193",
+    "diputado": "PATRICIO BRIONES MOLLER",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1194",
+    "diputado": "DANIEL BUSTOS LEAL",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1195",
+    "diputado": "CARLOS CARVAJAL GALLARDO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1196",
+    "diputado": "PRISCILLA CASTILLO GERLI",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1197",
+    "diputado": "CARLOS CHANDÍA ALARCÓN",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1198",
+    "diputado": "PAZ CHARPENTIER RAJCEVICH",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1199",
+    "diputado": "JAIME COLOMA ÁLAMOS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1200",
+    "diputado": "CRISTIAN CONTRERAS RADOVIC",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1201",
+    "diputado": "FLOR CONTRERAS VIVALLO",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1202",
+    "diputado": "EDUARDO CRETTON REBOLLEDO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1203",
+    "diputado": "SEBASTIÁN CRISTOFFANINI JARAQUEMADA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1204",
+    "diputado": "FRANCISCO CRISÓSTOMO LLANOS",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1205",
+    "diputado": "CARLOS CUADRADO PRATS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1206",
+    "diputado": "CAROLINA CUCUMIDES CALDERÓN",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1207",
+    "diputado": "VALENTINA CÁCERES MONSÁLVEZ",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1208",
+    "diputado": "JORGE DÍAZ IBARRA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1209",
+    "diputado": "MATÍAS FERNÁNDEZ HARTWIG",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1210",
+    "diputado": "GUSTAVO GATICA VILLARROEL",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1211",
+    "diputado": "SOFÍA GONZÁLEZ CORTÉS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1212",
+    "diputado": "ERICH GROHS MARÍN",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1213",
+    "diputado": "IRACÍ HASSLER JACOB",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1214",
+    "diputado": "CONSTANZA HUBE PORTUS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1215",
+    "diputado": "ALVARO ARTURO JOFRÉ CACERES",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1216",
+    "diputado": "STEPHANIE JÉLDREZ ORTIZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1217",
+    "diputado": "PIER KARLEZI HAZLEBY",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1218",
+    "diputado": "JOSÉ ANTONIO KAST ADRIASOLA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1219",
+    "diputado": "TOMÁS KAST SOMMERHOFF",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1220",
+    "diputado": "LEANDRO KUNSTMANN COLLADO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1221",
+    "diputado": "BENJAMÍN LORCA INZUNZA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1222",
+    "diputado": "ANDREA MACÍAS PALMA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1223",
+    "diputado": "HANS ALBERTO MAROWSKI CUEVAS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1224",
+    "diputado": "CRISTIAN MELLA ANDAUR",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1225",
+    "diputado": "CRISTIAN MENCHACA PINOCHET",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1226",
+    "diputado": "JOSÉ MONTALVA FEUERHAKE",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1227",
+    "diputado": "CLAUDIA MORA VEGA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1228",
+    "diputado": "PAULINA MUÑOZ MINTE",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1229",
+    "diputado": "JAVIER MUÑOZ RIQUELME",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1230",
+    "diputado": "ALEX NAHUELQUIN NAHUELQUIN",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1231",
+    "diputado": "XIMENA NARANJO PINTO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1232",
+    "diputado": "CRISTIAN NEIRA MARTÍNEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1233",
+    "diputado": "RICARDO NEUMANN BERTÍN",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1234",
+    "diputado": "MARIO OLAVARRÍA RODRÍGUEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1235",
+    "diputado": "JAVIER OLIVARES AVENDAÑO",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1236",
+    "diputado": "PAULA OLMOS CONTRERAS",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1237",
+    "diputado": "FRANCISCO ORREGO GUTIÉRREZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1238",
+    "diputado": "ÁLVARO ORTIZ VERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1239",
+    "diputado": "FABIÁN OSSANDÓN BRICEÑO",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1240",
+    "diputado": "ZANDRA PARISI FERNÁNDEZ",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1241",
+    "diputado": "PATRICIO PINILLA VALENCIA",
+    "seleccion": "No Vota"
+   },
+   {
+    "diputado_id": "1242",
+    "diputado": "RODRIGO RAMÍREZ PARRA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1243",
+    "diputado": "TAMARA RAMÍREZ RAMÍREZ",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1244",
+    "diputado": "CLAUDIA REYES LARENAS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1245",
+    "diputado": "ALEJANDRO RIQUELME DUCCI",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1246",
+    "diputado": "JOSÉ ANTONIO RIVAS VILLALOBOS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1247",
+    "diputado": "JAVIERA VALENTINA RODRÍGUEZ PASCUAL",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1248",
+    "diputado": "FELIPE ROSS CORREA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1249",
+    "diputado": "OMAR SABAT GUZMÁN",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1250",
+    "diputado": "BERNARDO SALINAS MAYA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1251",
+    "diputado": "MACARENA SANTELICES CAÑAS",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1252",
+    "diputado": "CONSTANZA GABRIELA SCHONHAUT SOTO",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1253",
+    "diputado": "FERNANDO UGARTE TEJEDA",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1254",
+    "diputado": "IGNACIO URCULLÚ CLÈMENT-LUND",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1255",
+    "diputado": "EILEEN URQUETA ROJAS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1256",
+    "diputado": "TATIANA KARINA URRUTIA HERRERA",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1257",
+    "diputado": "ALEJANDRA VALDEBENITO TORRES",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1258",
+    "diputado": "GUILLERMO VALDÉS CARMONA",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1259",
+    "diputado": "JUAN MARCELO VALENZUELA HENRIQUEZ",
+    "seleccion": "Abstención"
+   },
+   {
+    "diputado_id": "1260",
+    "diputado": "CÉSAR VALENZUELA MAASS",
+    "seleccion": "Afirmativo"
+   },
+   {
+    "diputado_id": "1261",
+    "diputado": "DANIEL VALENZUELA SALAZAR",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1262",
+    "diputado": "DIEGO VERGARA RODRÍGUEZ",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1263",
+    "diputado": "SEBASTIÁN NICOLÁS ZAMORA SOTO",
+    "seleccion": "En Contra"
+   },
+   {
+    "diputado_id": "1264",
+    "diputado": "FERNANDO ZAMORANO PERALTA",
     "seleccion": "Afirmativo"
    }
   ]
