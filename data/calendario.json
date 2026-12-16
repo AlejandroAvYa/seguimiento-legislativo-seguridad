@@ -401,8 +401,10 @@
    "hasta": "2026-12-27",
    "pasada": false,
    "actual": false,
-   "camara_sala": 0,
-   "camara_dias": [],
+   "camara_sala": 1,
+   "camara_dias": [
+    "2026-12-21"
+   ],
    "senado_sala": 0,
    "senado_dias": [],
    "senado_comisiones": 0,
@@ -1304,6 +1306,11 @@
   },
   {
    "fecha": "2026-12-16",
+   "tipo": "Ordinaria",
+   "estado": "Celebrada"
+  },
+  {
+   "fecha": "2026-12-21",
    "tipo": "Ordinaria",
    "estado": "Citada"
   }
