@@ -401,9 +401,11 @@
    "hasta": "2026-12-27",
    "pasada": false,
    "actual": false,
-   "camara_sala": 1,
+   "camara_sala": 3,
    "camara_dias": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
    ],
    "senado_sala": 0,
    "senado_dias": [],
@@ -1311,6 +1313,16 @@
   },
   {
    "fecha": "2026-12-21",
+   "tipo": "Ordinaria",
+   "estado": "Citada"
+  },
+  {
+   "fecha": "2026-12-22",
+   "tipo": "Ordinaria",
+   "estado": "Citada"
+  },
+  {
+   "fecha": "2026-12-23",
    "tipo": "Ordinaria",
    "estado": "Citada"
   }
