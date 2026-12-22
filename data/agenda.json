@@ -5,20 +5,6 @@
    "camara": "Cámara de Diputados",
    "tipo": "Sala",
    "fecha": "2026-12-22",
-   "instancia": "Sala de la Cámara · sesión especial N° 109",
-   "estado": "Citada",
-   "horario": "16:30 a 17:30",
-   "lugar": "",
-   "materia": "",
-   "boletines": [],
-   "invitados": [],
-   "link": "",
-   "seguidos": []
-  },
-  {
-   "camara": "Cámara de Diputados",
-   "tipo": "Sala",
-   "fecha": "2026-12-22",
    "instancia": "Sala de la Cámara · sesión especial N° 110",
    "estado": "Citada",
    "horario": "19:00 a 21:00",
@@ -46,6 +32,53 @@
  ],
  "plazos_indicaciones": [],
  "noticias_camara": [
+  {
+   "fecha": "2026-12-22",
+   "titulo": "Comisiones abordan derrames por parte de minera Los Bronces",
+   "link": "https://www.camara.cl/cms/2026/12/22/comisiones-abordan-derrames-por-parte-de-minera-los-bronces/",
+   "tipo": "Comisión",
+   "resumen": "Los vertimientos contaminantes al Estero San Francisco afectando los cauces del río Mapocho y Maipo y sus consecencias fueron analizados por las comisiones de Minería, Agricultura y Recursos Hídricos.",
+   "temas": [
+    "Comisión de Agricultura",
+    "Comisión de Minería",
+    "Comisión de Recursos Hídricos",
+    "Los Bronces",
+    "medio ambiente",
+    "Río Mapocho"
+   ],
+   "boletines": [],
+   "seguidos": []
+  },
+  {
+   "fecha": "2026-12-22",
+   "titulo": "Reajuste del sector público a pasos de ser ley",
+   "link": "https://www.camara.cl/cms/2026/12/22/reajuste-del-sector-publico-a-pasos-de-ser-ley/",
+   "tipo": "Sala",
+   "resumen": "La Sala de la Cámara respaldó el informe de comisión de mixta que resolvió las últimas diferencias con el Senado en torno a esta propuesta, restando solo la ratificación del Senado para que pase a fase de promulgación.",
+   "temas": [
+    "bono extraordinario de apoyo familiar",
+    "IFE",
+    "Reajuste del sector público"
+   ],
+   "boletines": [],
+   "seguidos": []
+  },
+  {
+   "fecha": "2026-12-22",
+   "titulo": "A ley reforma al mercado de capitales que facilita acceso a la primera vivienda",
+   "link": "https://www.camara.cl/cms/2026/12/22/a-ley-reforma-al-mercado-de-capitales-que-facilita-acceso-a-la-primera-vivienda/",
+   "tipo": "Sala",
+   "resumen": "La propuesta concluyó su tramitación en el Congreso Nacional tras la aprobación, en la Sala de la Cámara, de las modificaciones planteadas por el Senado. Entre los cambios esta reconocer ahorros previos y pagos en verde.",
+   "temas": [
+    "Acceso a la vivienda",
+    "Bancos e instituciones financieras",
+    "créditos hipotecarios",
+    "Mercado de capitales",
+    "MK4"
+   ],
+   "boletines": [],
+   "seguidos": []
+  },
   {
    "fecha": "2026-12-21",
    "titulo": "Reajuste del sector público y reforma al Mercado de capitales en la tabla semanal de la Cámara",
