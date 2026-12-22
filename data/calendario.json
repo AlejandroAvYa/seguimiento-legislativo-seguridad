@@ -378,7 +378,7 @@
    "hasta": "2026-12-27",
    "pasada": false,
    "actual": true,
-   "camara_sala": 4,
+   "camara_sala": 5,
    "camara_dias": [
     "2026-12-21",
     "2026-12-22",
@@ -1312,6 +1312,11 @@
   {
    "fecha": "2026-12-22",
    "tipo": "Ordinaria",
+   "estado": "Celebrada"
+  },
+  {
+   "fecha": "2026-12-22",
+   "tipo": "Especial",
    "estado": "Citada"
   },
   {
