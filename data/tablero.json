@@ -4,7 +4,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 3095,
+   "dias": 3096,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -62,7 +62,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 260 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 261 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -87,7 +87,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 198,
+   "dias": 199,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -145,7 +145,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 107 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 108 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-09-08",
@@ -166,7 +166,7 @@
   "n_urgencias_en_etapa": 15,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 1072,
+   "dias": 1073,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -223,6 +223,10 @@
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Urgencia renovada sin avance",
     "detalle": "Se han presentado 15 urgencias desde su último avance (2026-05-05) sin que haya informe, votación ni cambio de etapa."
    },
@@ -249,7 +253,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 79,
+   "dias": 80,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -307,7 +311,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 79 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 80 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-10-06",
@@ -328,7 +332,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1584,
+   "dias": 1585,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -386,7 +390,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 205 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 206 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -475,7 +479,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 450,
+   "dias": 451,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -532,6 +536,10 @@
     "detalle": "Simple: el plazo se cumplió el 2026-12-10 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Detenido en la misma etapa",
     "detalle": "Lleva 426 días en Sala."
    }
@@ -554,7 +562,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 351,
+   "dias": 352,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -629,7 +637,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1451,
+   "dias": 1452,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -768,7 +776,7 @@
   "n_urgencias_en_etapa": 3,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1353,
+   "dias": 1354,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -826,7 +834,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 36 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 37 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -851,7 +859,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 29,
+   "dias": 30,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -926,7 +934,7 @@
   "n_urgencias_en_etapa": 37,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 961,
+   "dias": 962,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -974,13 +982,17 @@
   "urgencia_vigente": "Simple",
   "urgencia_vence_estimado": "2026-12-24",
   "urgencia_plazo": "Vence 2026-12-24",
-  "prioridad_indice": 53,
-  "prioridad_nivel": "Alta",
-  "accion_sugerida": "Revisar la estrategia: la urgencia se renueva sin que el proyecto avance (gestionar tabla en la comisión o reevaluar la urgencia)",
+  "prioridad_indice": 38,
+  "prioridad_nivel": "Media",
+  "accion_sugerida": "Decidir si se renueva o se retira la urgencia",
   "alertas": [
    {
-    "tipo": "Urgencia por vencer",
-    "detalle": "Simple vence el 2026-12-24 (en 0 días)."
+    "tipo": "Urgencia con plazo cumplido",
+    "detalle": "Simple: el plazo se cumplió el 2026-12-24 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -1078,7 +1090,7 @@
   "n_urgencias_en_etapa": 65,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1240,
+   "dias": 1241,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -1135,6 +1147,10 @@
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Urgencia renovada sin avance",
     "detalle": "Se han presentado 65 urgencias desde su último avance (2024-06-19) sin que haya informe, votación ni cambio de etapa."
    },
@@ -1161,7 +1177,7 @@
   "n_urgencias_en_etapa": 9,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 135,
+   "dias": 136,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -1216,6 +1232,10 @@
    {
     "tipo": "Urgencia con plazo cumplido",
     "detalle": "Discusión inmediata: el plazo se cumplió el 2026-11-30 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-24",
@@ -1561,7 +1581,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 983,
+   "dias": 984,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -1619,7 +1639,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 276 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 277 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -1644,7 +1664,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 979,
+   "dias": 980,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -1702,7 +1722,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 260 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 261 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -1727,7 +1747,7 @@
   "n_urgencias_en_etapa": 5,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 204,
+   "dias": 205,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -1785,7 +1805,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 107 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 108 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -1874,7 +1894,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 191,
+   "dias": 192,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -1932,7 +1952,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 107 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 108 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-09-08",
@@ -1953,7 +1973,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 954,
+   "dias": 955,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -2011,7 +2031,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 45 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 46 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -2036,7 +2056,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 944,
+   "dias": 945,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -2094,7 +2114,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 276 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 277 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -2119,7 +2139,7 @@
   "n_urgencias_en_etapa": 6,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 281,
+   "dias": 282,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -2177,7 +2197,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 156 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 157 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -2202,7 +2222,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 79,
+   "dias": 80,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -2260,7 +2280,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 79 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 80 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -2285,7 +2305,7 @@
   "n_urgencias_en_etapa": 23,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 646,
+   "dias": 647,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -2428,7 +2448,7 @@
   "n_urgencias_en_etapa": 3,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 807,
+   "dias": 808,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -2503,7 +2523,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 351,
+   "dias": 352,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -2561,7 +2581,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 44 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 45 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -2586,7 +2606,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 618,
+   "dias": 619,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -2643,6 +2663,10 @@
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Detenido en la misma etapa",
     "detalle": "Lleva 594 días en Comisión de Seguridad Pública."
    }
@@ -2665,7 +2689,7 @@
   "n_urgencias_en_etapa": 2,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 618,
+   "dias": 619,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -2715,8 +2739,12 @@
   "urgencia_plazo": "",
   "prioridad_indice": 51,
   "prioridad_nivel": "Alta",
-  "accion_sugerida": "Seguimiento semanal de la comisión",
+  "accion_sugerida": "Pedir que la comisión ponga el proyecto en tabla",
   "alertas": [
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
    {
     "tipo": "Detenido en la misma etapa",
     "detalle": "Lleva 594 días en Comisión de Seguridad Pública."
@@ -2740,7 +2768,7 @@
   "n_urgencias_en_etapa": 15,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 254,
+   "dias": 255,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -2797,6 +2825,10 @@
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Urgencia renovada sin avance",
     "detalle": "Se han presentado 15 urgencias desde su último avance (2026-04-14) sin que haya informe, votación ni cambio de etapa."
    },
@@ -2823,7 +2855,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 246,
+   "dias": 247,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -2962,7 +2994,7 @@
   "n_urgencias_en_etapa": 8,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 380,
+   "dias": 381,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -3020,7 +3052,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 52 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 53 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -3045,7 +3077,7 @@
   "n_urgencias_en_etapa": 2,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 654,
+   "dias": 655,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -3103,7 +3135,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 205 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 206 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -3192,7 +3224,7 @@
   "n_urgencias_en_etapa": 11,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 274,
+   "dias": 275,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -3250,7 +3282,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 128 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 129 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -3279,7 +3311,7 @@
   "n_urgencias_en_etapa": 12,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 254,
+   "dias": 255,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -3331,6 +3363,10 @@
   "prioridad_nivel": "Alta",
   "accion_sugerida": "Revisar la estrategia: la urgencia se renueva sin que el proyecto avance (gestionar tabla en la comisión o reevaluar la urgencia)",
   "alertas": [
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
    {
     "tipo": "Urgencia renovada sin avance",
     "detalle": "Se han presentado 12 urgencias desde su último avance (2026-04-14) sin que haya informe, votación ni cambio de etapa."
@@ -3422,7 +3458,7 @@
   "n_urgencias_en_etapa": 18,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 394,
+   "dias": 395,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -3479,6 +3515,10 @@
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Urgencia renovada sin avance",
     "detalle": "Se han presentado 18 urgencias desde su último avance (2025-11-25) sin que haya informe, votación ni cambio de etapa."
    },
@@ -3505,7 +3545,7 @@
   "n_urgencias_en_etapa": 2,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 548,
+   "dias": 549,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -3563,7 +3603,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 248 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 249 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -3588,7 +3628,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 129,
+   "dias": 130,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -3643,6 +3683,10 @@
    {
     "tipo": "Urgencia con plazo cumplido",
     "detalle": "Discusión inmediata: el plazo se cumplió el 2026-11-30 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -3731,7 +3775,7 @@
   "n_urgencias_en_etapa": 13,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 289,
+   "dias": 290,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -3789,7 +3833,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 86 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 87 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -3882,7 +3926,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 345,
+   "dias": 346,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -3957,7 +4001,7 @@
   "n_urgencias_en_etapa": 3,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 520,
+   "dias": 521,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -4015,7 +4059,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 205 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 206 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -4040,7 +4084,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 106,
+   "dias": 107,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -4098,7 +4142,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 86 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 87 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -4123,7 +4167,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 445,
+   "dias": 446,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -4198,7 +4242,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 128,
+   "dias": 129,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -4268,7 +4312,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 365,
+   "dias": 366,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -4323,6 +4367,10 @@
    {
     "tipo": "Urgencia con plazo cumplido",
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -4411,7 +4459,7 @@
   "n_urgencias_en_etapa": 10,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 225,
+   "dias": 226,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -4469,7 +4517,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 44 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 45 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -4562,7 +4610,7 @@
   "n_urgencias_en_etapa": 8,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 225,
+   "dias": 226,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -4620,7 +4668,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 44 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 45 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -4645,7 +4693,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 85,
+   "dias": 86,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -4703,7 +4751,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 36 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 37 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-18",
@@ -4724,7 +4772,7 @@
   "n_urgencias_en_etapa": 12,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 183,
+   "dias": 184,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -4779,6 +4827,10 @@
    {
     "tipo": "Urgencia con plazo cumplido",
     "detalle": "Discusión inmediata: el plazo se cumplió el 2026-11-30 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -4867,7 +4919,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 57,
+   "dias": 58,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -4925,7 +4977,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 57 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-10-28",
@@ -4946,7 +4998,7 @@
   "n_urgencias_en_etapa": 14,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 232,
+   "dias": 233,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -5004,7 +5056,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 44 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 45 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -5097,7 +5149,7 @@
   "n_urgencias_en_etapa": 9,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 142,
+   "dias": 143,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -5152,6 +5204,10 @@
    {
     "tipo": "Urgencia con plazo cumplido",
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-24",
@@ -5172,7 +5228,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 44,
+   "dias": 45,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -5227,6 +5283,10 @@
    {
     "tipo": "Urgencia con plazo cumplido",
     "detalle": "Suma: el plazo se cumplió el 2026-12-09 y no hay renovación registrada."
+   },
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-24",
@@ -5298,6 +5358,10 @@
     "detalle": "Discusión inmediata: el plazo se cumplió el 2026-11-30 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Votación rechazada",
     "detalle": "La última votación registrada en la Sala de la Cámara (2026-09-22) fue rechazada (88 a favor, 28 en contra). Puede referirse a la idea de legislar o a una norma en particular."
    }
@@ -5320,7 +5384,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 79,
+   "dias": 80,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -5378,7 +5442,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 79 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 80 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-10-06",
@@ -5399,7 +5463,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 202,
+   "dias": 203,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -5457,7 +5521,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 57 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-10-28",
@@ -5478,7 +5542,7 @@
   "n_urgencias_en_etapa": 17,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 195,
+   "dias": 196,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -5557,7 +5621,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 198,
+   "dias": 199,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -5615,7 +5679,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 57 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-10-28",
@@ -5636,7 +5700,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 188,
+   "dias": 189,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -5694,7 +5758,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -5719,7 +5783,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 57,
+   "dias": 58,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -5777,7 +5841,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 57 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 58 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-10-28",
@@ -5798,7 +5862,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 183,
+   "dias": 184,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -5856,7 +5920,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 107 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 108 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-09-08",
@@ -5877,7 +5941,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 127,
+   "dias": 128,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -5947,7 +6011,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 182,
+   "dias": 183,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -6005,7 +6069,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 52 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 53 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-02",
@@ -6026,7 +6090,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 179,
+   "dias": 180,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -6084,7 +6148,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 52 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 53 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-02",
@@ -6105,7 +6169,7 @@
   "n_urgencias_en_etapa": 8,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 143,
+   "dias": 144,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -6163,7 +6227,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-23",
@@ -6248,7 +6312,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 142,
+   "dias": 143,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -6306,7 +6370,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 38 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 39 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-16",
@@ -6327,7 +6391,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 141,
+   "dias": 142,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -6385,7 +6449,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-23",
@@ -6406,7 +6470,7 @@
   "n_urgencias_en_etapa": 7,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 141,
+   "dias": 142,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -6464,7 +6528,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-23",
@@ -6485,7 +6549,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 92,
+   "dias": 93,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -6542,6 +6606,10 @@
     "detalle": "Discusión inmediata: el plazo se cumplió el 2026-11-30 y no hay renovación registrada."
    },
    {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   },
+   {
     "tipo": "Votación rechazada",
     "detalle": "La última votación registrada en la Sala de la Cámara (2026-09-23) fue rechazada (63 a favor, 70 en contra). Puede referirse a la idea de legislar o a una norma en particular."
    }
@@ -6564,7 +6632,7 @@
   "n_urgencias_en_etapa": 1,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 93,
+   "dias": 94,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -6639,7 +6707,7 @@
   "n_urgencias_en_etapa": 0,
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 44,
+   "dias": 45,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -6689,8 +6757,13 @@
   "urgencia_plazo": "",
   "prioridad_indice": 51,
   "prioridad_nivel": "Alta",
-  "accion_sugerida": "Seguimiento semanal de la comisión",
-  "alertas": [],
+  "accion_sugerida": "Pedir que la comisión ponga el proyecto en tabla",
+  "alertas": [
+   {
+    "tipo": "Urgencia sin movimiento",
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+   }
+  ],
   "ultimo_tramite_fecha": "2026-11-24",
   "ultimo_tramite": "Cuenta del Mensaje 489-374 que retira y hace presente la urgencia Suma",
   "ley_numero": "",
@@ -6773,7 +6846,7 @@
   "n_urgencias_en_etapa": 4,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 115,
+   "dias": 116,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -6831,7 +6904,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 38 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 39 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-16",
@@ -6852,7 +6925,7 @@
   "n_urgencias_en_etapa": 3,
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 122,
+   "dias": 123,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -6910,7 +6983,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "ultimo_tramite_fecha": "2026-11-23",
