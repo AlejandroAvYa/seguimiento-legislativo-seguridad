@@ -1,56 +1,6 @@
 {
  "semanas": [
   {
-   "desde": "2026-10-26",
-   "hasta": "2026-11-01",
-   "pasada": true,
-   "actual": false,
-   "camara_sala": 5,
-   "camara_dias": [
-    "2026-10-26",
-    "2026-10-27",
-    "2026-10-28"
-   ],
-   "senado_sala": 4,
-   "senado_dias": [
-    "2026-10-27",
-    "2026-10-28"
-   ],
-   "senado_comisiones": 0,
-   "senado_comisiones_seguidos": 0,
-   "camara_comisiones": 0,
-   "camara_comisiones_seguidos": 0,
-   "feriados": [
-    {
-     "fecha": "2026-10-31",
-     "nombre": "Día de las Iglesias Evangélicas y Protestantes",
-     "fuente": "api.boostr.cl"
-    },
-    {
-     "fecha": "2026-11-01",
-     "nombre": "Día de Todos los Santos",
-     "fuente": "api.boostr.cl"
-    }
-   ],
-   "urgencias_vencen": [
-    {
-     "boletin": "17675-25",
-     "urgencia": "Simple",
-     "vence": "2026-10-29"
-    },
-    {
-     "boletin": "17757-29",
-     "urgencia": "Simple",
-     "vence": "2026-10-29"
-    },
-    {
-     "boletin": "18161-07",
-     "urgencia": "Simple",
-     "vence": "2026-10-29"
-    }
-   ]
-  },
-  {
    "desde": "2026-11-02",
    "hasta": "2026-11-08",
    "pasada": true,
@@ -376,8 +326,8 @@
   {
    "desde": "2026-12-21",
    "hasta": "2026-12-27",
-   "pasada": false,
-   "actual": true,
+   "pasada": true,
+   "actual": false,
    "camara_sala": 5,
    "camara_dias": [
     "2026-12-21",
@@ -434,7 +384,7 @@
    "desde": "2026-12-28",
    "hasta": "2027-01-03",
    "pasada": false,
-   "actual": false,
+   "actual": true,
    "camara_sala": 0,
    "camara_dias": [],
    "senado_sala": 0,
@@ -487,6 +437,22 @@
   {
    "desde": "2027-01-18",
    "hasta": "2027-01-24",
+   "pasada": false,
+   "actual": false,
+   "camara_sala": 0,
+   "camara_dias": [],
+   "senado_sala": 0,
+   "senado_dias": [],
+   "senado_comisiones": 0,
+   "senado_comisiones_seguidos": 0,
+   "camara_comisiones": 0,
+   "camara_comisiones_seguidos": 0,
+   "feriados": [],
+   "urgencias_vencen": []
+  },
+  {
+   "desde": "2027-01-25",
+   "hasta": "2027-01-31",
    "pasada": false,
    "actual": false,
    "camara_sala": 0,

@@ -144,7 +144,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 263 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 264 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -162,7 +162,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 3098,
+   "dias": 3099,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -2451,7 +2451,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 110 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 111 días."
    }
   ],
   "n_alertas": 2,
@@ -2466,7 +2466,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 201,
+   "dias": 202,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -4085,7 +4085,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -4108,7 +4108,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 1075,
+   "dias": 1076,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -6462,7 +6462,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    }
   ],
   "n_alertas": 2,
@@ -6477,7 +6477,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 82,
+   "dias": 83,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -6744,7 +6744,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 208 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 209 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -6762,7 +6762,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1587,
+   "dias": 1588,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -35819,7 +35819,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -35838,7 +35838,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 453,
+   "dias": 454,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -39863,7 +39863,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 354,
+   "dias": 355,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -40086,7 +40086,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1454,
+   "dias": 1455,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -79371,7 +79371,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 39 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 40 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -79389,7 +79389,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1356,
+   "dias": 1357,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -81031,7 +81031,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
    }
   ],
   "n_alertas": 2,
@@ -81046,7 +81046,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 32,
+   "dias": 33,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -82615,7 +82615,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -82638,7 +82638,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 964,
+   "dias": 965,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -96570,7 +96570,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -96592,7 +96592,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 1243,
+   "dias": 1244,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -99852,7 +99852,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    }
   ],
   "n_alertas": 2,
@@ -99867,7 +99867,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 138,
+   "dias": 139,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -116284,7 +116284,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 279 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 280 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -116302,7 +116302,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 986,
+   "dias": 987,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -116490,7 +116490,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 263 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 264 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -116508,7 +116508,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 982,
+   "dias": 983,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -118737,7 +118737,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 110 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 111 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -118756,7 +118756,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 207,
+   "dias": 208,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -139132,7 +139132,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 110 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 111 días."
    }
   ],
   "n_alertas": 2,
@@ -139147,7 +139147,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 194,
+   "dias": 195,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -140370,7 +140370,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 48 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 49 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -140388,7 +140388,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 957,
+   "dias": 958,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -140575,7 +140575,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 279 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 280 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -140593,7 +140593,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 947,
+   "dias": 948,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -141874,7 +141874,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 159 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 160 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -141893,7 +141893,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 284,
+   "dias": 285,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -145027,7 +145027,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -145046,7 +145046,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 82,
+   "dias": 83,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -146812,7 +146812,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 649,
+   "dias": 650,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -148984,7 +148984,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 810,
+   "dias": 811,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -151263,7 +151263,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 47 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 48 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -151282,7 +151282,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 354,
+   "dias": 355,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -153528,7 +153528,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -153547,7 +153547,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 621,
+   "dias": 622,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -154742,7 +154742,7 @@
   "alertas": [
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -154761,7 +154761,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 621,
+   "dias": 622,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -158077,7 +158077,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -158100,7 +158100,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 257,
+   "dias": 258,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -159429,7 +159429,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 249,
+   "dias": 250,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -163403,7 +163403,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 55 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 56 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -163422,7 +163422,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 383,
+   "dias": 384,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -163651,7 +163651,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 208 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 209 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -163669,7 +163669,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 657,
+   "dias": 658,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -167022,7 +167022,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 131 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 132 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -167045,7 +167045,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 277,
+   "dias": 278,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -167566,7 +167566,7 @@
   "alertas": [
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -167589,7 +167589,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 257,
+   "dias": 258,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -190916,7 +190916,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -190939,7 +190939,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 397,
+   "dias": 398,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -191170,7 +191170,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 251 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 252 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -191188,7 +191188,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 551,
+   "dias": 552,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -194383,7 +194383,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -194402,7 +194402,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 132,
+   "dias": 133,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -197901,7 +197901,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 89 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 90 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -197924,7 +197924,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 292,
+   "dias": 293,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -200916,7 +200916,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 348,
+   "dias": 349,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más lento que lo habitual"
@@ -201171,7 +201171,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 208 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 209 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -201189,7 +201189,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 523,
+   "dias": 524,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -206092,7 +206092,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 89 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 90 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -206111,7 +206111,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 109,
+   "dias": 110,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -206425,7 +206425,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 448,
+   "dias": 449,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más lento que lo habitual"
@@ -209493,7 +209493,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 131,
+   "dias": 132,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -210473,7 +210473,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -210491,7 +210491,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 368,
+   "dias": 369,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -217015,7 +217015,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 47 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 48 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -217038,7 +217038,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 228,
+   "dias": 229,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -246618,7 +246618,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 47 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 48 días."
    },
    {
     "tipo": "Detenido en la misma etapa",
@@ -246637,7 +246637,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 228,
+   "dias": 229,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -247752,7 +247752,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 39 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 40 días."
    }
   ],
   "n_alertas": 2,
@@ -247767,7 +247767,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 88,
+   "dias": 89,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -249165,7 +249165,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -249184,7 +249184,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 186,
+   "dias": 187,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -252021,7 +252021,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 60 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 61 días."
    }
   ],
   "n_alertas": 2,
@@ -252036,7 +252036,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 60,
+   "dias": 61,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -252528,7 +252528,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 47 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 48 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -252550,7 +252550,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 235,
+   "dias": 236,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -257271,7 +257271,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    }
   ],
   "n_alertas": 2,
@@ -257286,7 +257286,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 145,
+   "dias": 146,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -258679,7 +258679,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    }
   ],
   "n_alertas": 2,
@@ -258694,7 +258694,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 47,
+   "dias": 48,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -260124,7 +260124,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -260572,7 +260572,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 82 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 83 días."
    }
   ],
   "n_alertas": 2,
@@ -260587,7 +260587,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 82,
+   "dias": 83,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -260897,7 +260897,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 60 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 61 días."
    }
   ],
   "n_alertas": 2,
@@ -260912,7 +260912,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 205,
+   "dias": 206,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -261370,7 +261370,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
    },
    {
     "tipo": "Urgencia renovada sin avance",
@@ -261389,7 +261389,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 198,
+   "dias": 199,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -261641,7 +261641,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 60 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 61 días."
    }
   ],
   "n_alertas": 2,
@@ -261656,7 +261656,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 201,
+   "dias": 202,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -264867,7 +264867,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 35 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -264886,7 +264886,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 191,
+   "dias": 192,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -265303,7 +265303,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 60 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 61 días."
    }
   ],
   "n_alertas": 2,
@@ -265318,7 +265318,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 60,
+   "dias": 61,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -265796,7 +265796,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 110 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 111 días."
    }
   ],
   "n_alertas": 2,
@@ -265810,7 +265810,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 186,
+   "dias": 187,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -267040,7 +267040,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 130,
+   "dias": 131,
    "mediana": 197,
    "n_base": 19,
    "lectura": "dentro de lo habitual"
@@ -267270,7 +267270,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 55 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 56 días."
    }
   ],
   "n_alertas": 2,
@@ -267284,7 +267284,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 185,
+   "dias": 186,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -267568,7 +267568,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 55 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 56 días."
    }
   ],
   "n_alertas": 2,
@@ -267582,7 +267582,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 182,
+   "dias": 183,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -267914,7 +267914,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 35 días."
    }
   ],
   "n_alertas": 2,
@@ -267928,7 +267928,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 146,
+   "dias": 147,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -274399,7 +274399,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 41 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 42 días."
    }
   ],
   "n_alertas": 2,
@@ -274413,7 +274413,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 145,
+   "dias": 146,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -274711,7 +274711,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 35 días."
    }
   ],
   "n_alertas": 2,
@@ -274725,7 +274725,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 144,
+   "dias": 145,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -275027,7 +275027,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 35 días."
    }
   ],
   "n_alertas": 2,
@@ -275041,7 +275041,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 144,
+   "dias": 145,
    "mediana": 251,
    "n_base": 60,
    "lectura": "dentro de lo habitual"
@@ -278218,7 +278218,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    },
    {
     "tipo": "Votación rechazada",
@@ -278237,7 +278237,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 95,
+   "dias": 96,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -280904,7 +280904,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 31 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 32 días."
    }
   ],
   "n_alertas": 2,
@@ -280919,7 +280919,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 96,
+   "dias": 97,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -281305,7 +281305,7 @@
   "alertas": [
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 33 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
    }
   ],
   "n_alertas": 1,
@@ -281320,7 +281320,7 @@
   ],
   "ritmo": {
    "tramite": "Segundo trámite",
-   "dias": 47,
+   "dias": 48,
    "mediana": 197,
    "n_base": 19,
    "lectura": "más rápido que lo habitual"
@@ -281797,7 +281797,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 41 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 42 días."
    }
   ],
   "n_alertas": 2,
@@ -281811,7 +281811,7 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 118,
+   "dias": 119,
    "mediana": 251,
    "n_base": 60,
    "lectura": "más rápido que lo habitual"
@@ -282025,7 +282025,7 @@
    },
    {
     "tipo": "Urgencia sin movimiento",
-    "detalle": "Tiene urgencia, pero su último trámite fue hace 34 días."
+    "detalle": "Tiene urgencia, pero su último trámite fue hace 35 días."
    }
   ],
   "n_alertas": 2,
@@ -282039,10 +282039,10 @@
   ],
   "ritmo": {
    "tramite": "Primer trámite",
-   "dias": 125,
+   "dias": 126,
    "mediana": 251,
    "n_base": 60,
-   "lectura": "más rápido que lo habitual"
+   "lectura": "dentro de lo habitual"
   },
   "comision_actual": {},
   "resumen": {
