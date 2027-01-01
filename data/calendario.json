@@ -407,8 +407,10 @@
    "hasta": "2027-01-10",
    "pasada": false,
    "actual": false,
-   "camara_sala": 0,
-   "camara_dias": [],
+   "camara_sala": 1,
+   "camara_dias": [
+    "2027-01-04"
+   ],
    "senado_sala": 0,
    "senado_dias": [],
    "senado_comisiones": 0,
@@ -635,6 +637,11 @@
   }
  ],
  "_camara_sesiones": [
+  {
+   "fecha": "2027-01-04",
+   "tipo": "Ordinaria",
+   "estado": "Citada"
+  },
   {
    "fecha": "2026-01-05",
    "tipo": "Ordinaria",
